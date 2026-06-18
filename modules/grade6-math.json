@@ -1,0 +1,2802 @@
+[
+  {
+    "id": 1,
+    "question": "1/5 × 5/4 = ?",
+    "answer": "1/4",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 2,
+    "question": "2/2 × 1/3 = ?",
+    "answer": "1/3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 3,
+    "question": "5/5 ÷ 1/5 = ?",
+    "answer": "5/1",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 4,
+    "question": "小丽看一本162页的书，已读25%，已读多少页？",
+    "answer": "40.5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 5,
+    "question": "化简 6:12 = ?",
+    "answer": "1:2",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 6,
+    "question": "2/4 + 5/8 = ?",
+    "answer": "9/8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 7,
+    "question": "原价137元，打9折，现价多少元？",
+    "answer": "123.3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 8,
+    "question": "1/2 + 1/4 = ?",
+    "answer": "3/4",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 9,
+    "question": "1/4 × 3/4 = ?",
+    "answer": "3/16",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 10,
+    "question": "5/5 ÷ 3/5 = ?",
+    "answer": "5/3",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 11,
+    "question": "5/6 ÷ 3/4 = ?",
+    "answer": "10/9",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 12,
+    "question": "化简 12:6 = ?",
+    "answer": "2:1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 13,
+    "question": "5/4 ÷ 2/6 = ?",
+    "answer": "15/4",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 14,
+    "question": "1/3 ÷ 4/3 = ?",
+    "answer": "1/4",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 15,
+    "question": "1/2 × 3/2 = ?",
+    "answer": "3/4",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 16,
+    "question": "2/6 + 1/5 = ?",
+    "answer": "8/15",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 17,
+    "question": "原价102元，打9折，现价多少元？",
+    "answer": "91.8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 18,
+    "question": "小芳看一本155页的书，已读25%，已读多少页？",
+    "answer": "38.75",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 19,
+    "question": "3/2 × 4/5 = ?",
+    "answer": "6/5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 20,
+    "question": "2/3 + 1/3 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 21,
+    "question": "小华看一本65页的书，已读10%，已读多少页？",
+    "answer": "6.5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 22,
+    "question": "小丽看一本135页的书，已读25%，已读多少页？",
+    "answer": "33.75",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 23,
+    "question": "2/3 × 4/4 = ?",
+    "answer": "2/3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 24,
+    "question": "1/4 + 3/4 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 25,
+    "question": "原价248元，打8.5折，现价多少元？",
+    "answer": "210.8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 26,
+    "question": "4/4 ÷ 5/4 = ?",
+    "answer": "4/5",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 27,
+    "question": "小华看一本109页的书，已读10%，已读多少页？",
+    "answer": "10.9",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 28,
+    "question": "2/5 + 3/5 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 29,
+    "question": "原价288元，打8折，现价多少元？",
+    "answer": "230.4",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 30,
+    "question": "化简 24:18 = ?",
+    "answer": "4:3",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 31,
+    "question": "原价238元，打9折，现价多少元？",
+    "answer": "214.2",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 32,
+    "question": "原价242元，打7.5折，现价多少元？",
+    "answer": "181.5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 33,
+    "question": "3/4 + 1/4 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 34,
+    "question": "1/4 × 3/6 = ?",
+    "answer": "1/8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 35,
+    "question": "5/3 ÷ 5/2 = ?",
+    "answer": "2/3",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 36,
+    "question": "1/4 ÷ 2/2 = ?",
+    "answer": "1/4",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 37,
+    "question": "小明看一本197页的书，已读10%，已读多少页？",
+    "answer": "19.7",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 38,
+    "question": "小红看一本50页的书，已读25%，已读多少页？",
+    "answer": "12.5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 39,
+    "question": "化简 12:6 = ?",
+    "answer": "2:1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 40,
+    "question": "原价101元，打9折，现价多少元？",
+    "answer": "90.9",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 41,
+    "question": "小刚看一本97页的书，已读15%，已读多少页？",
+    "answer": "14.55",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 42,
+    "question": "3/4 + 1/5 = ?",
+    "answer": "19/20",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 43,
+    "question": "原价99元，打8.5折，现价多少元？",
+    "answer": "84.15",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 44,
+    "question": "1/2 + 2/4 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 45,
+    "question": "2/3 + 2/8 = ?",
+    "answer": "11/12",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 46,
+    "question": "2/4 × 2/5 = ?",
+    "answer": "1/5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 47,
+    "question": "原价166元，打7.5折，现价多少元？",
+    "answer": "124.5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 48,
+    "question": "1/4 × 1/3 = ?",
+    "answer": "1/12",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 49,
+    "question": "4/4 ÷ 4/5 = ?",
+    "answer": "5/4",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 50,
+    "question": "4/5 × 3/4 = ?",
+    "answer": "3/5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 51,
+    "question": "3/3 × 2/3 = ?",
+    "answer": "2/3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 52,
+    "question": "化简 24:18 = ?",
+    "answer": "4:3",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 53,
+    "question": "小刚看一本173页的书，已读10%，已读多少页？",
+    "answer": "17.3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 54,
+    "question": "2/3 + 1/3 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 55,
+    "question": "5/3 ÷ 2/5 = ?",
+    "answer": "25/6",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 56,
+    "question": "1/2 + 1/2 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 57,
+    "question": "2/3 + 1/3 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 58,
+    "question": "原价228元，打8.5折，现价多少元？",
+    "answer": "193.8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 59,
+    "question": "原价191元，打9折，现价多少元？",
+    "answer": "171.9",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 60,
+    "question": "化简 18:12 = ?",
+    "answer": "3:2",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 61,
+    "question": "1/4 + 3/8 = ?",
+    "answer": "5/8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 62,
+    "question": "2/3 ÷ 4/2 = ?",
+    "answer": "1/3",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 63,
+    "question": "1/4 ÷ 3/2 = ?",
+    "answer": "1/6",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 64,
+    "question": "1/5 + 1/4 = ?",
+    "answer": "9/20",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 65,
+    "question": "2/6 × 5/5 = ?",
+    "answer": "1/3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 66,
+    "question": "1/4 + 2/5 = ?",
+    "answer": "13/20",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 67,
+    "question": "原价117元，打7.5折，现价多少元？",
+    "answer": "87.75",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 68,
+    "question": "原价251元，打8折，现价多少元？",
+    "answer": "200.8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 69,
+    "question": "4/5 + 4/5 = ?",
+    "answer": "8/5",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 70,
+    "question": "小丽看一本108页的书，已读20%，已读多少页？",
+    "answer": "21.6",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 71,
+    "question": "化简 6:18 = ?",
+    "answer": "1:3",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 72,
+    "question": "3/5 × 3/5 = ?",
+    "answer": "9/25",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 73,
+    "question": "化简 18:12 = ?",
+    "answer": "3:2",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 74,
+    "question": "2/3 + 1/3 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 75,
+    "question": "2/3 + 1/3 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 76,
+    "question": "4/4 ÷ 5/2 = ?",
+    "answer": "2/5",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 77,
+    "question": "3/4 ÷ 4/3 = ?",
+    "answer": "9/16",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 78,
+    "question": "小芳看一本129页的书，已读20%，已读多少页？",
+    "answer": "25.8",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 79,
+    "question": "2/3 + 2/6 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 80,
+    "question": "4/6 ÷ 1/2 = ?",
+    "answer": "4/3",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 81,
+    "question": "1/3 × 5/2 = ?",
+    "answer": "5/6",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 82,
+    "question": "原价134元，打8.5折，现价多少元？",
+    "answer": "113.9",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 83,
+    "question": "原价95元，打8折，现价多少元？",
+    "answer": "76",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 84,
+    "question": "原价109元，打7.5折，现价多少元？",
+    "answer": "81.75",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 85,
+    "question": "1/3 + 3/4 = ?",
+    "answer": "13/12",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 86,
+    "question": "6/10 + 5/10 = ?",
+    "answer": "11/10",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 87,
+    "question": "原价288元，打9折，现价多少元？",
+    "answer": "259.2",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 88,
+    "question": "4/4 ÷ 2/2 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 89,
+    "question": "小刚看一本60页的书，已读10%，已读多少页？",
+    "answer": "6",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 90,
+    "question": "1/3 + 1/3 = ?",
+    "answer": "2/3",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 91,
+    "question": "4/3 ÷ 1/6 = ?",
+    "answer": "8/1",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 92,
+    "question": "3/5 × 4/4 = ?",
+    "answer": "3/5",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 93,
+    "question": "3/2 × 4/4 = ?",
+    "answer": "3/2",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 94,
+    "question": "1/6 + 4/6 = ?",
+    "answer": "5/6",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 95,
+    "question": "1/6 ÷ 5/5 = ?",
+    "answer": "1/6",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 96,
+    "question": "4/5 ÷ 2/2 = ?",
+    "answer": "4/5",
+    "category": "分数与百分数",
+    "difficulty": 3
+  },
+  {
+    "id": 97,
+    "question": "5/2 × 2/3 = ?",
+    "answer": "5/3",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 98,
+    "question": "2/2 × 1/2 = ?",
+    "answer": "1/2",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 99,
+    "question": "2/3 + 2/3 = ?",
+    "answer": "4/3",
+    "category": "分数与百分数",
+    "difficulty": 1
+  },
+  {
+    "id": 100,
+    "question": "2/6 + 2/3 = ?",
+    "answer": "1/1",
+    "category": "分数与百分数",
+    "difficulty": 2
+  },
+  {
+    "id": 101,
+    "question": "半径6cm的圆，直径是多少？",
+    "answer": "12",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 102,
+    "question": "半径4cm的圆，面积是多少π？",
+    "answer": "16π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 103,
+    "question": "半径5cm的圆，直径是多少？",
+    "answer": "10",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 104,
+    "question": "半径7cm的圆，面积约多少？（π取3.14）",
+    "answer": "153.9",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 105,
+    "question": "直径8cm的圆，半径是多少？",
+    "answer": "4",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 106,
+    "question": "直径12cm的圆，半径是多少？",
+    "answer": "6",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 107,
+    "question": "半径5cm的圆，面积是多少π？",
+    "answer": "25π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 108,
+    "question": "半径8cm的圆，直径是多少？",
+    "answer": "16",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 109,
+    "question": "半径4cm的圆，面积是多少π？",
+    "answer": "16π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 110,
+    "question": "半径8cm的圆，周长约多少？（π取3.14）",
+    "answer": "50.2",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 111,
+    "question": "半径6cm的圆，周长是多少π？",
+    "answer": "12π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 112,
+    "question": "半径5cm的圆，面积是多少π？",
+    "answer": "25π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 113,
+    "question": "半径6cm的圆，面积约多少？（π取3.14）",
+    "answer": "113.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 114,
+    "question": "半径4cm的圆，面积约多少？（π取3.14）",
+    "answer": "50.2",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 115,
+    "question": "半径4cm的圆，面积是多少π？",
+    "answer": "16π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 116,
+    "question": "半径6cm的圆，面积是多少π？",
+    "answer": "36π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 117,
+    "question": "直径2cm的圆，半径是多少？",
+    "answer": "1",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 118,
+    "question": "半径3cm的圆，周长是多少π？",
+    "answer": "6π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 119,
+    "question": "半径3cm的圆，直径是多少？",
+    "answer": "6",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 120,
+    "question": "直径13cm的圆，半径是多少？",
+    "answer": "6.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 121,
+    "question": "半径8cm的圆，周长约多少？（π取3.14）",
+    "answer": "50.2",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 122,
+    "question": "半径3cm的圆，周长是多少π？",
+    "answer": "6π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 123,
+    "question": "半径6cm的圆，面积约多少？（π取3.14）",
+    "answer": "113.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 124,
+    "question": "半径4cm的圆，周长约多少？（π取3.14）",
+    "answer": "25.1",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 125,
+    "question": "半径6cm的圆，直径是多少？",
+    "answer": "12",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 126,
+    "question": "半径3cm的圆，周长是多少π？",
+    "answer": "6π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 127,
+    "question": "半径3cm的圆，周长约多少？（π取3.14）",
+    "answer": "18.8",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 128,
+    "question": "半径3cm的圆，面积约多少？（π取3.14）",
+    "answer": "28.3",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 129,
+    "question": "半径6cm的圆，周长是多少π？",
+    "answer": "12π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 130,
+    "question": "半径5cm的圆，面积是多少π？",
+    "answer": "25π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 131,
+    "question": "直径2cm的圆，半径是多少？",
+    "answer": "1",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 132,
+    "question": "半径7cm的圆，面积约多少？（π取3.14）",
+    "answer": "153.9",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 133,
+    "question": "半径5cm的圆，面积约多少？（π取3.14）",
+    "answer": "78.5",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 134,
+    "question": "半径3cm的圆，面积约多少？（π取3.14）",
+    "answer": "28.3",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 135,
+    "question": "半径8cm的圆，周长约多少？（π取3.14）",
+    "answer": "50.2",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 136,
+    "question": "半径3cm的圆，面积是多少π？",
+    "answer": "9π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 137,
+    "question": "半径2cm的圆，周长是多少π？",
+    "answer": "4π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 138,
+    "question": "半径6cm的圆，面积是多少π？",
+    "answer": "36π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 139,
+    "question": "半径7cm的圆，直径是多少？",
+    "answer": "14",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 140,
+    "question": "半径2cm的圆，面积是多少π？",
+    "answer": "4π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 141,
+    "question": "半径8cm的圆，周长约多少？（π取3.14）",
+    "answer": "50.2",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 142,
+    "question": "半径4cm的圆，周长是多少π？",
+    "answer": "8π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 143,
+    "question": "半径9cm的圆，直径是多少？",
+    "answer": "18",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 144,
+    "question": "半径8cm的圆，周长约多少？（π取3.14）",
+    "answer": "50.2",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 145,
+    "question": "半径7cm的圆，周长约多少？（π取3.14）",
+    "answer": "44.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 146,
+    "question": "半径7cm的圆，周长是多少π？",
+    "answer": "14π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 147,
+    "question": "半径3cm的圆，直径是多少？",
+    "answer": "6",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 148,
+    "question": "半径7cm的圆，直径是多少？",
+    "answer": "14",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 149,
+    "question": "直径7cm的圆，半径是多少？",
+    "answer": "3.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 150,
+    "question": "半径6cm的圆，周长约多少？（π取3.14）",
+    "answer": "37.7",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 151,
+    "question": "半径7cm的圆，面积约多少？（π取3.14）",
+    "answer": "153.9",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 152,
+    "question": "半径6cm的圆，面积是多少π？",
+    "answer": "36π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 153,
+    "question": "半径4cm的圆，周长是多少π？",
+    "answer": "8π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 154,
+    "question": "半径5cm的圆，周长是多少π？",
+    "answer": "10π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 155,
+    "question": "半径5cm的圆，面积约多少？（π取3.14）",
+    "answer": "78.5",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 156,
+    "question": "半径9cm的圆，直径是多少？",
+    "answer": "18",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 157,
+    "question": "半径5cm的圆，周长是多少π？",
+    "answer": "10π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 158,
+    "question": "直径11cm的圆，半径是多少？",
+    "answer": "5.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 159,
+    "question": "半径8cm的圆，直径是多少？",
+    "answer": "16",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 160,
+    "question": "半径8cm的圆，直径是多少？",
+    "answer": "16",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 161,
+    "question": "半径4cm的圆，周长约多少？（π取3.14）",
+    "answer": "25.1",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 162,
+    "question": "半径7cm的圆，周长约多少？（π取3.14）",
+    "answer": "44.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 163,
+    "question": "半径2cm的圆，面积是多少π？",
+    "answer": "4π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 164,
+    "question": "直径9cm的圆，半径是多少？",
+    "answer": "4.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 165,
+    "question": "半径2cm的圆，周长是多少π？",
+    "answer": "4π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 166,
+    "question": "直径2cm的圆，半径是多少？",
+    "answer": "1",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 167,
+    "question": "直径14cm的圆，半径是多少？",
+    "answer": "7",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 168,
+    "question": "半径7cm的圆，周长约多少？（π取3.14）",
+    "answer": "44.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 169,
+    "question": "半径7cm的圆，周长约多少？（π取3.14）",
+    "answer": "44.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 170,
+    "question": "直径7cm的圆，半径是多少？",
+    "answer": "3.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 171,
+    "question": "半径6cm的圆，直径是多少？",
+    "answer": "12",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 172,
+    "question": "半径6cm的圆，面积是多少π？",
+    "answer": "36π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 173,
+    "question": "半径3cm的圆，周长是多少π？",
+    "answer": "6π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 174,
+    "question": "半径3cm的圆，周长约多少？（π取3.14）",
+    "answer": "18.8",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 175,
+    "question": "直径10cm的圆，半径是多少？",
+    "answer": "5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 176,
+    "question": "半径4cm的圆，周长是多少π？",
+    "answer": "8π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 177,
+    "question": "半径6cm的圆，面积约多少？（π取3.14）",
+    "answer": "113.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 178,
+    "question": "半径8cm的圆，直径是多少？",
+    "answer": "16",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 179,
+    "question": "半径1cm的圆，直径是多少？",
+    "answer": "2",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 180,
+    "question": "半径3cm的圆，面积约多少？（π取3.14）",
+    "answer": "28.3",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 181,
+    "question": "半径8cm的圆，面积约多少？（π取3.14）",
+    "answer": "201.0",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 182,
+    "question": "直径10cm的圆，半径是多少？",
+    "answer": "5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 183,
+    "question": "半径1cm的圆，直径是多少？",
+    "answer": "2",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 184,
+    "question": "半径5cm的圆，面积约多少？（π取3.14）",
+    "answer": "78.5",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 185,
+    "question": "直径6cm的圆，半径是多少？",
+    "answer": "3",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 186,
+    "question": "半径7cm的圆，周长是多少π？",
+    "answer": "14π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 187,
+    "question": "半径7cm的圆，面积约多少？（π取3.14）",
+    "answer": "153.9",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 188,
+    "question": "直径3cm的圆，半径是多少？",
+    "answer": "1.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 189,
+    "question": "半径8cm的圆，直径是多少？",
+    "answer": "16",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 190,
+    "question": "半径6cm的圆，周长是多少π？",
+    "answer": "12π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 191,
+    "question": "半径5cm的圆，面积是多少π？",
+    "answer": "25π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 192,
+    "question": "半径5cm的圆，周长约多少？（π取3.14）",
+    "answer": "31.4",
+    "category": "圆",
+    "difficulty": 3
+  },
+  {
+    "id": 193,
+    "question": "直径17cm的圆，半径是多少？",
+    "answer": "8.5",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 194,
+    "question": "半径9cm的圆，直径是多少？",
+    "answer": "18",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 195,
+    "question": "直径18cm的圆，半径是多少？",
+    "answer": "9",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 196,
+    "question": "半径7cm的圆，面积是多少π？",
+    "answer": "49π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 197,
+    "question": "半径6cm的圆，周长是多少π？",
+    "answer": "12π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 198,
+    "question": "半径5cm的圆，面积是多少π？",
+    "answer": "25π",
+    "category": "圆",
+    "difficulty": 2
+  },
+  {
+    "id": 199,
+    "question": "半径6cm的圆，直径是多少？",
+    "answer": "12",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 200,
+    "question": "半径6cm的圆，直径是多少？",
+    "answer": "12",
+    "category": "圆",
+    "difficulty": 1
+  },
+  {
+    "id": 201,
+    "question": "将12按2:4分配，较多的那份是多少？",
+    "answer": "8",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 202,
+    "question": "y与x成正比例，x=9时y=63，x=10时y=?",
+    "answer": "70",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 203,
+    "question": "6:8 = 3:x，x=?",
+    "answer": "4",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 204,
+    "question": "化简 28:14 = ?",
+    "answer": "2:1",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 205,
+    "question": "3:6 = x:6，x=?",
+    "answer": "3",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 206,
+    "question": "4:2 = 4:x，x=?",
+    "answer": "2",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 207,
+    "question": "y与x成正比例，x=8时y=32，x=9时y=?",
+    "answer": "36",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 208,
+    "question": "2:8 = x:8，x=?",
+    "answer": "2",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 209,
+    "question": "化简 8:24 = ?",
+    "answer": "1:3",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 210,
+    "question": "y与x成正比例，x=5时y=20，x=6时y=?",
+    "answer": "24",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 211,
+    "question": "y与x成正比例，x=9时y=45，x=10时y=?",
+    "answer": "50",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 212,
+    "question": "7:3 = x:3，x=?",
+    "answer": "7",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 213,
+    "question": "化简 6:8 = ?",
+    "answer": "3:4",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 214,
+    "question": "化简 8:40 = ?",
+    "answer": "1:5",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 215,
+    "question": "化简 20:12 = ?",
+    "answer": "5:3",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 216,
+    "question": "6:3 = x:8，x=?",
+    "answer": "16",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 217,
+    "question": "将40按5:3分配，较多的那份是多少？",
+    "answer": "25",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 218,
+    "question": "化简 30:15 = ?",
+    "answer": "2:1",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 219,
+    "question": "化简 28:35 = ?",
+    "answer": "4:5",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 220,
+    "question": "y与x成正比例，x=9时y=54，x=10时y=?",
+    "answer": "60",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 221,
+    "question": "2:1 = x:8，x=?",
+    "answer": "16",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 222,
+    "question": "y与x成正比例，x=2时y=8，x=3时y=?",
+    "answer": "12",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 223,
+    "question": "y与x成正比例，x=2时y=4，x=3时y=?",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 224,
+    "question": "将14按2:5分配，较多的那份是多少？",
+    "answer": "10",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 225,
+    "question": "3:9 = 1:x，x=?",
+    "answer": "3",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 226,
+    "question": "y与x成正比例，x=3时y=12，x=4时y=?",
+    "answer": "16",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 227,
+    "question": "化简 3:18 = ?",
+    "answer": "1:6",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 228,
+    "question": "化简 4:6 = ?",
+    "answer": "2:3",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 229,
+    "question": "y与x成正比例，x=9时y=63，x=10时y=?",
+    "answer": "70",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 230,
+    "question": "化简 5:10 = ?",
+    "answer": "1:2",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 231,
+    "question": "y与x成正比例，x=2时y=8，x=3时y=?",
+    "answer": "12",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 232,
+    "question": "y与x成正比例，x=8时y=56，x=9时y=?",
+    "answer": "63",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 233,
+    "question": "y与x成正比例，x=7时y=21，x=8时y=?",
+    "answer": "24",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 234,
+    "question": "将10按2:3分配，较多的那份是多少？",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 235,
+    "question": "y与x成正比例，x=4时y=28，x=5时y=?",
+    "answer": "35",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 236,
+    "question": "8:1 = x:6，x=?",
+    "answer": "48",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 237,
+    "question": "y与x成正比例，x=2时y=6，x=3时y=?",
+    "answer": "9",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 238,
+    "question": "将12按5:1分配，较多的那份是多少？",
+    "answer": "10",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 239,
+    "question": "7:1 = x:3，x=?",
+    "answer": "21",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 240,
+    "question": "y与x成正比例，x=6时y=30，x=7时y=?",
+    "answer": "35",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 241,
+    "question": "将35按3:4分配，较多的那份是多少？",
+    "answer": "20",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 242,
+    "question": "将10按2:3分配，较多的那份是多少？",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 243,
+    "question": "7:2 = x:8，x=?",
+    "answer": "28",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 244,
+    "question": "化简 6:9 = ?",
+    "answer": "2:3",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 245,
+    "question": "6:7 = 6:x，x=?",
+    "answer": "7",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 246,
+    "question": "y与x成正比例，x=2时y=8，x=3时y=?",
+    "answer": "12",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 247,
+    "question": "3:4 = 3:x，x=?",
+    "answer": "4",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 248,
+    "question": "将15按3:2分配，较多的那份是多少？",
+    "answer": "9",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 249,
+    "question": "化简 16:40 = ?",
+    "answer": "2:5",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 250,
+    "question": "y与x成正比例，x=4时y=12，x=5时y=?",
+    "answer": "15",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 251,
+    "question": "将54按5:4分配，较多的那份是多少？",
+    "answer": "30",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 252,
+    "question": "将27按5:4分配，较多的那份是多少？",
+    "answer": "15",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 253,
+    "question": "将9按2:1分配，较多的那份是多少？",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 254,
+    "question": "8:1 = 8:x，x=?",
+    "answer": "1",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 255,
+    "question": "将20按1:3分配，较多的那份是多少？",
+    "answer": "15",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 256,
+    "question": "将10按2:3分配，较多的那份是多少？",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 257,
+    "question": "将20按1:3分配，较多的那份是多少？",
+    "answer": "15",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 258,
+    "question": "将48按3:5分配，较多的那份是多少？",
+    "answer": "30",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 259,
+    "question": "化简 18:36 = ?",
+    "answer": "1:2",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 260,
+    "question": "y与x成正比例，x=2时y=4，x=3时y=?",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 261,
+    "question": "将36按4:5分配，较多的那份是多少？",
+    "answer": "20",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 262,
+    "question": "y与x成正比例，x=2时y=8，x=3时y=?",
+    "answer": "12",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 263,
+    "question": "将6按1:2分配，较多的那份是多少？",
+    "answer": "4",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 264,
+    "question": "7:3 = x:6，x=?",
+    "answer": "14",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 265,
+    "question": "化简 6:12 = ?",
+    "answer": "1:2",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 266,
+    "question": "将12按2:4分配，较多的那份是多少？",
+    "answer": "8",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 267,
+    "question": "y与x成正比例，x=9时y=27，x=10时y=?",
+    "answer": "30",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 268,
+    "question": "y与x成正比例，x=4时y=8，x=5时y=?",
+    "answer": "10",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 269,
+    "question": "y与x成正比例，x=6时y=30，x=7时y=?",
+    "answer": "35",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 270,
+    "question": "y与x成正比例，x=9时y=18，x=10时y=?",
+    "answer": "20",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 271,
+    "question": "将15按3:2分配，较多的那份是多少？",
+    "answer": "9",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 272,
+    "question": "将45按4:5分配，较多的那份是多少？",
+    "answer": "25",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 273,
+    "question": "化简 16:32 = ?",
+    "answer": "1:2",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 274,
+    "question": "将42按3:4分配，较多的那份是多少？",
+    "answer": "24",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 275,
+    "question": "化简 24:36 = ?",
+    "answer": "2:3",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 276,
+    "question": "y与x成正比例，x=8时y=56，x=9时y=?",
+    "answer": "63",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 277,
+    "question": "将28按4:3分配，较多的那份是多少？",
+    "answer": "16",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 278,
+    "question": "y与x成正比例，x=1时y=3，x=2时y=?",
+    "answer": "6",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 279,
+    "question": "将27按5:4分配，较多的那份是多少？",
+    "answer": "15",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 280,
+    "question": "化简 36:18 = ?",
+    "answer": "2:1",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 281,
+    "question": "3:6 = 7:x，x=?",
+    "answer": "14",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 282,
+    "question": "将16按1:3分配，较多的那份是多少？",
+    "answer": "12",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 283,
+    "question": "1:3 = 8:x，x=?",
+    "answer": "24",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 284,
+    "question": "3:6 = 7:x，x=?",
+    "answer": "14",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 285,
+    "question": "1:8 = 4:x，x=?",
+    "answer": "32",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 286,
+    "question": "将35按4:3分配，较多的那份是多少？",
+    "answer": "20",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 287,
+    "question": "y与x成正比例，x=7时y=42，x=8时y=?",
+    "answer": "48",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 288,
+    "question": "将25按3:2分配，较多的那份是多少？",
+    "answer": "15",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 289,
+    "question": "8:4 = x:1，x=?",
+    "answer": "2",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 290,
+    "question": "化简 24:20 = ?",
+    "answer": "6:5",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 291,
+    "question": "将15按4:1分配，较多的那份是多少？",
+    "answer": "12",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 292,
+    "question": "将10按1:4分配，较多的那份是多少？",
+    "answer": "8",
+    "category": "比例",
+    "difficulty": 3
+  },
+  {
+    "id": 293,
+    "question": "y与x成正比例，x=2时y=14，x=3时y=?",
+    "answer": "21",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 294,
+    "question": "y与x成正比例，x=8时y=40，x=9时y=?",
+    "answer": "45",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 295,
+    "question": "化简 21:42 = ?",
+    "answer": "1:2",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 296,
+    "question": "化简 18:24 = ?",
+    "answer": "3:4",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 297,
+    "question": "2:4 = 4:x，x=?",
+    "answer": "8",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 298,
+    "question": "化简 3:6 = ?",
+    "answer": "1:2",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 299,
+    "question": "2:8 = 5:x，x=?",
+    "answer": "20",
+    "category": "比例",
+    "difficulty": 2
+  },
+  {
+    "id": 300,
+    "question": "化简 14:42 = ?",
+    "answer": "1:3",
+    "category": "比例",
+    "difficulty": 1
+  },
+  {
+    "id": 301,
+    "question": "(-4) - (-2) = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 302,
+    "question": "(-8) - (-1) = ?",
+    "answer": "-7",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 303,
+    "question": "(-1) × 4 = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 304,
+    "question": "9 + (-4) = ?",
+    "answer": "1",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 305,
+    "question": "(-3) ÷ 1 = ?",
+    "answer": "-3.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 306,
+    "question": "(-4) ÷ 5 = ?",
+    "answer": "-0.8",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 307,
+    "question": "(-1) × 1 = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 308,
+    "question": "(-4) + (-8) = ?",
+    "answer": "-12",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 309,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 310,
+    "question": "(-1) × 3 = ?",
+    "answer": "-3",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 311,
+    "question": "1 + (-1) = ?",
+    "answer": "0",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 312,
+    "question": "(-5) × 3 = ?",
+    "answer": "-15",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 313,
+    "question": "3 + (-1) = ?",
+    "answer": "2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 314,
+    "question": "(-6) + (-2) = ?",
+    "answer": "-8",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 315,
+    "question": "(-2) ÷ 2 = ?",
+    "answer": "-1.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 316,
+    "question": "(-6) + 8 = ?",
+    "answer": "0",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 317,
+    "question": "(-9) + 6 = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 318,
+    "question": "3 + (-1) = ?",
+    "answer": "2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 319,
+    "question": "(-4) - (-3) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 320,
+    "question": "(-5) - (-2) = ?",
+    "answer": "-3",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 321,
+    "question": "(-2) + (-5) = ?",
+    "answer": "-7",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 322,
+    "question": "(-1) × 4 = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 323,
+    "question": "(-3) × 4 = ?",
+    "answer": "-12",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 324,
+    "question": "(-4) ÷ 5 = ?",
+    "answer": "-0.8",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 325,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 326,
+    "question": "(-2) ÷ 1 = ?",
+    "answer": "-2.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 327,
+    "question": "(-1) × 1 = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 328,
+    "question": "(-9) + 1 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 329,
+    "question": "4 + (-1) = ?",
+    "answer": "0",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 330,
+    "question": "4 + (-3) = ?",
+    "answer": "2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 331,
+    "question": "(-1) + 5 = ?",
+    "answer": "6",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 332,
+    "question": "(-3) + (-7) = ?",
+    "answer": "-10",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 333,
+    "question": "(-2) ÷ 2 = ?",
+    "answer": "-1.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 334,
+    "question": "(-9) - (-5) = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 335,
+    "question": "(-5) ÷ 2 = ?",
+    "answer": "-2.5",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 336,
+    "question": "(-4) + 5 = ?",
+    "answer": "-3",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 337,
+    "question": "(-7) - (-3) = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 338,
+    "question": "(-5) + (-7) = ?",
+    "answer": "-12",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 339,
+    "question": "(-7) - (-4) = ?",
+    "answer": "-3",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 340,
+    "question": "7 + (-3) = ?",
+    "answer": "4",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 341,
+    "question": "(-1) × 4 = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 342,
+    "question": "6 + (-3) = ?",
+    "answer": "5",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 343,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 344,
+    "question": "(-8) + 2 = ?",
+    "answer": "-6",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 345,
+    "question": "(-5) × 4 = ?",
+    "answer": "-20",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 346,
+    "question": "5 + (-3) = ?",
+    "answer": "3",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 347,
+    "question": "(-3) ÷ 1 = ?",
+    "answer": "-3.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 348,
+    "question": "(-2) × 1 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 349,
+    "question": "(-2) ÷ 1 = ?",
+    "answer": "-2.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 350,
+    "question": "(-2) ÷ 3 = ?",
+    "answer": "-0.7",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 351,
+    "question": "(-2) ÷ 3 = ?",
+    "answer": "-0.7",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 352,
+    "question": "(-5) × 4 = ?",
+    "answer": "-20",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 353,
+    "question": "(-5) ÷ 1 = ?",
+    "answer": "-5.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 354,
+    "question": "(-8) + (-6) = ?",
+    "answer": "-14",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 355,
+    "question": "(-5) × 5 = ?",
+    "answer": "-25",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 356,
+    "question": "(-9) + 6 = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 357,
+    "question": "(-1) × 2 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 358,
+    "question": "(-5) + 6 = ?",
+    "answer": "2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 359,
+    "question": "(-5) - (-2) = ?",
+    "answer": "-3",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 360,
+    "question": "(-7) + (-3) = ?",
+    "answer": "-10",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 361,
+    "question": "7 + (-2) = ?",
+    "answer": "6",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 362,
+    "question": "(-4) ÷ 2 = ?",
+    "answer": "-2.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 363,
+    "question": "(-1) × 2 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 364,
+    "question": "(-2) ÷ 3 = ?",
+    "answer": "-0.7",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 365,
+    "question": "(-5) ÷ 4 = ?",
+    "answer": "-1.3",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 366,
+    "question": "(-1) ÷ 3 = ?",
+    "answer": "-0.3",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 367,
+    "question": "(-8) + (-7) = ?",
+    "answer": "-15",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 368,
+    "question": "9 + (-8) = ?",
+    "answer": "2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 369,
+    "question": "1 + (-1) = ?",
+    "answer": "0",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 370,
+    "question": "(-1) + (-3) = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 371,
+    "question": "(-7) + 4 = ?",
+    "answer": "1",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 372,
+    "question": "(-9) + 7 = ?",
+    "answer": "-6",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 373,
+    "question": "(-8) + 4 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 374,
+    "question": "(-1) ÷ 2 = ?",
+    "answer": "-0.5",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 375,
+    "question": "(-7) + (-2) = ?",
+    "answer": "-9",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 376,
+    "question": "(-3) + 3 = ?",
+    "answer": "0",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 377,
+    "question": "(-5) ÷ 5 = ?",
+    "answer": "-1.0",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 378,
+    "question": "(-1) × 2 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 379,
+    "question": "(-2) + (-3) = ?",
+    "answer": "-5",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 380,
+    "question": "(-4) × 4 = ?",
+    "answer": "-16",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 381,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 382,
+    "question": "(-1) ÷ 4 = ?",
+    "answer": "-0.3",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 383,
+    "question": "5 + (-2) = ?",
+    "answer": "2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 384,
+    "question": "(-6) + 2 = ?",
+    "answer": "1",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 385,
+    "question": "(-8) + (-5) = ?",
+    "answer": "-13",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 386,
+    "question": "(-8) - (-4) = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 387,
+    "question": "(-4) - (-3) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 388,
+    "question": "(-3) + (-5) = ?",
+    "answer": "-8",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 389,
+    "question": "(-5) + 9 = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 390,
+    "question": "(-4) + (-6) = ?",
+    "answer": "-10",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 391,
+    "question": "(-8) + 7 = ?",
+    "answer": "-5",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 392,
+    "question": "(-4) × 1 = ?",
+    "answer": "-4",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 393,
+    "question": "9 + (-3) = ?",
+    "answer": "4",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 394,
+    "question": "(-6) + (-5) = ?",
+    "answer": "-11",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 395,
+    "question": "(-1) ÷ 5 = ?",
+    "answer": "-0.2",
+    "category": "负数",
+    "difficulty": 3
+  },
+  {
+    "id": 396,
+    "question": "(-6) - (-4) = ?",
+    "answer": "-2",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 397,
+    "question": "(-6) - (-3) = ?",
+    "answer": "-3",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 398,
+    "question": "(-8) - (-7) = ?",
+    "answer": "-1",
+    "category": "负数",
+    "difficulty": 2
+  },
+  {
+    "id": 399,
+    "question": "(-5) + 2 = ?",
+    "answer": "0",
+    "category": "负数",
+    "difficulty": 1
+  },
+  {
+    "id": 400,
+    "question": "(-2) ÷ 4 = ?",
+    "answer": "-0.5",
+    "category": "负数",
+    "difficulty": 3
+  }
+]

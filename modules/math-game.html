@@ -1,0 +1,617 @@
+ <!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ <title>鏁板闂叧</title>
+ <style>
+   * { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+   body {
+     font-family: -apple-system, "PingFang SC", system-ui, sans-serif;
+     min-height: 100dvh;
+     background: linear-gradient(180deg, #e0f2fe 0%, #dbeafe 30%, #fef9c3 100%);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 16px;
+   }
+ 
+   .card {
+     background: rgba(255,255,255,.92);
+     backdrop-filter: blur(8px);
+     -webkit-backdrop-filter: blur(8px);
+     border-radius: 28px;
+     padding: 24px;
+     width: 100%;
+     max-width: 400px;
+     box-shadow: 0 8px 40px rgba(0,0,0,.07);
+   }
+ 
+   /* ---- top bar ---- */
+   .top-bar {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin-bottom: 16px;
+   }
+   .btn-back {
+     background: none;
+     border: none;
+     font-size: 22px;
+     cursor: pointer;
+     padding: 4px 6px;
+     border-radius: 10px;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-back:active { background: #f1f5f9; }
+ 
+   .badge {
+     font-size: 13px;
+     font-weight: 600;
+     padding: 4px 12px;
+     border-radius: 20px;
+   }
+   .badge-grade {
+     background: #eef2ff;
+     color: #6366f1;
+     cursor: pointer;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .badge-score {
+     background: #fef3c7;
+     color: #d97706;
+   }
+ 
+   /* ---- question ---- */
+   .q-area {
+     background: #f8fafc;
+     border-radius: 18px;
+     padding: 28px 20px;
+     margin-bottom: 20px;
+     text-align: center;
+     min-height: 120px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+   }
+   .q-text {
+     font-size: 22px;
+     font-weight: 700;
+     color: #1e293b;
+     line-height: 1.6;
+     animation: fade-slide .35s ease;
+   }
+   .q-topic {
+     display: inline-block;
+     font-size: 12px;
+     font-weight: 600;
+     background: #ede9fe;
+     color: #6d28d9;
+     padding: 2px 10px;
+     border-radius: 10px;
+     margin-top: 10px;
+   }
+   @keyframes fade-slide {
+     0%   { transform: translateY(12px); opacity: 0; }
+     100% { transform: translateY(0);    opacity: 1; }
+   }
+ 
+   /* ---- progress bar ---- */
+   .progress-wrap {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     margin-bottom: 16px;
+   }
+   .progress-track {
+     flex: 1;
+     height: 8px;
+     background: #f1f5f9;
+     border-radius: 4px;
+     overflow: hidden;
+   }
+   .progress-fill {
+     height: 100%;
+     background: linear-gradient(90deg, #6366f1, #818cf8);
+     border-radius: 4px;
+     transition: width .4s ease;
+     width: 0%;
+   }
+   .progress-label {
+     font-size: 12px;
+     color: #64748b;
+     font-weight: 600;
+     white-space: nowrap;
+   }
+ 
+   /* ---- input ---- */
+   .input-row {
+     display: flex;
+     gap: 10px;
+     margin-bottom: 12px;
+   }
+   .input-row input {
+     flex: 1;
+     padding: 14px 16px;
+     border: 2px solid #e2e8f0;
+     border-radius: 14px;
+     font-size: 20px;
+     font-weight: 600;
+     outline: none;
+     transition: border-color .15s;
+     text-align: center;
+   }
+   .input-row input:focus { border-color: #6366f1; }
+   .input-row input:disabled { background: #f8fafc; color: #475569; }
+   .input-row input.correct { border-color: #4ade80; background: #f0fdf4; }
+   .input-row input.wrong   { border-color: #f87171; background: #fef2f2; animation: shake .4s ease; }
+ 
+   .btn-submit {
+     padding: 14px 24px;
+     background: linear-gradient(135deg, #6366f1, #818cf8);
+     color: #fff;
+     font-size: 17px;
+     font-weight: 600;
+     border: none;
+     border-radius: 14px;
+     cursor: pointer;
+     transition: transform .15s;
+     white-space: nowrap;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-submit:active { transform: scale(.96); }
+   .btn-submit:disabled { opacity: .5; cursor: default; transform: none; }
+ 
+   /* ---- feedback ---- */
+   .feedback {
+     text-align: center;
+     padding: 14px;
+     border-radius: 14px;
+     font-size: 20px;
+     font-weight: 700;
+     display: none;
+     margin-bottom: 12px;
+   }
+   .feedback.show { display: block; }
+   .feedback.ok {
+     background: #f0fdf4;
+     color: #16a34a;
+     animation: feedback-pop .4s cubic-bezier(.34,1.56,.64,1);
+   }
+   .feedback.fail {
+     background: #fef2f2;
+     color: #dc2626;
+     animation: feedback-pop .4s ease;
+   }
+   @keyframes feedback-pop {
+     0%   { transform: scale(.5); opacity: 0; }
+     100% { transform: scale(1);  opacity: 1; }
+   }
+   @keyframes shake {
+     0%, 100% { transform: translateX(0); }
+     20%      { transform: translateX(-8px); }
+     40%      { transform: translateX(8px); }
+     60%      { transform: translateX(-6px); }
+     80%      { transform: translateX(6px); }
+   }
+ 
+   .correct-answer {
+     font-size: 14px;
+     color: #64748b;
+     margin-bottom: 12px;
+     display: none;
+   }
+   .correct-answer.show { display: block; text-align: center; }
+   .correct-answer strong { color: #16a34a; }
+ 
+   .btn-next {
+     display: none;
+     width: 100%;
+     padding: 14px 0;
+     background: linear-gradient(135deg, #6366f1, #818cf8);
+     color: #fff;
+     font-size: 16px;
+     font-weight: 600;
+     border: none;
+     border-radius: 14px;
+     cursor: pointer;
+     transition: transform .15s;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-next:active { transform: scale(.96); }
+   .btn-next.show { display: block; animation: feedback-pop .35s cubic-bezier(.34,1.56,.64,1); }
+ 
+   /* ---- grade selector modal ---- */
+   .modal-overlay {
+     display: none;
+     position: fixed;
+     top: 0; left: 0; right: 0; bottom: 0;
+     background: rgba(0,0,0,.3);
+     z-index: 100;
+     align-items: center;
+     justify-content: center;
+     padding: 24px;
+   }
+   .modal-overlay.show { display: flex; }
+   .modal-box {
+     background: #fff;
+     border-radius: 24px;
+     padding: 28px 24px;
+     width: 100%;
+     max-width: 320px;
+     text-align: center;
+     animation: feedback-pop .3s cubic-bezier(.34,1.56,.64,1);
+   }
+   .modal-box h2 {
+     font-size: 18px;
+     color: #1e293b;
+     margin-bottom: 16px;
+   }
+   .modal-btn {
+     display: block;
+     width: 100%;
+     padding: 14px;
+     margin-bottom: 10px;
+     border: 2px solid #e2e8f0;
+     border-radius: 14px;
+     background: #fff;
+     font-size: 17px;
+     font-weight: 600;
+     color: #1e293b;
+     cursor: pointer;
+     transition: all .15s;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .modal-btn:last-child { margin-bottom: 0; }
+   .modal-btn:hover { border-color: #6366f1; background: #eef2ff; }
+   .modal-btn:active { transform: scale(.97); }
+   .modal-btn .sub {
+     font-size: 12px;
+     font-weight: 400;
+     color: #94a3b8;
+     display: block;
+     margin-top: 2px;
+   }
+   .modal-close {
+     margin-top: 12px;
+     background: none;
+     border: none;
+     font-size: 14px;
+     color: #94a3b8;
+     cursor: pointer;
+     padding: 8px;
+   }
+ </style>
+ </head>
+ <body>
+ 
+ <div class="card">
+   <div class="top-bar">
+     <button class="btn-back" onclick="history.back()">\u2190</button>
+     <span class="badge badge-grade" id="gradeBadge">\u5E74\u7EA7 \u25BC</span>
+     <span class="badge badge-score" id="scoreBadge">\u2B50 0</span>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+ 
+   <div class="progress-wrap">
+     <div class="progress-track"><div class="progress-fill" id="progressFill">
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+     <span class="progress-label" id="progressLabel">0/0</span>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+ 
+   <div class="q-area">
+     <div>
+       <div class="q-text" id="questionText">\u52A0\u8F7D\u4E2D\u2026
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+       <div class="q-topic" id="topicTag">
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+ 
+   <div class="input-row">
+     <input type="text" id="answerInput" placeholder="\u8F93\u5165\u7B54\u6848" autocomplete="off" inputmode="text">
+     <button class="btn-submit" id="submitBtn">\u786E\u5B9A</button>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+ 
+   <div class="feedback" id="feedback">
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+   <div class="correct-answer" id="correctAnswer">
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+   <button class="btn-next" id="nextBtn">\u2192 \u4E0B\u4E00\u9898</button>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+ 
+ <!-- grade selector modal -->
+ <div class="modal-overlay" id="gradeModal">
+   <div class="modal-box">
+     <h2>\u9009\u62E9\u5E74\u7EA7</h2>
+     <button class="modal-btn" data-grade="5">\u4E94\u5E74\u7EA7<span class="sub">\u5C0F\u6570 \u00B7 \u5206\u6570 \u00B7 \u65B9\u7A0B</span></button>
+     <button class="modal-btn" data-grade="6">\u516D\u5E74\u7EA7<span class="sub">\u767E\u5206\u6570 \u00B7 \u5706 \u00B7 \u6BD4\u4F8B</span></button>
+     <button class="modal-btn" data-grade="7">\u4E03\u5E74\u7EA7<span class="sub">\u6709\u7406\u6570 \u00B7 \u65B9\u7A0B \u00B7 \u4E0D\u7B49\u5F0F</span></button>
+     <button class="modal-close" id="modalClose">\u53D6\u6D88</button>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+<div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+  </div>
+ </div>
+ 
+  <div style="text-align:center;margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+    <a href="wrong-book.html" style="font-size:13px;color:#6366f1;text-decoration:none">📝 查看错题本 →</a>
+    <a href="weakness-analysis.html" style="font-size:13px;color:#6366f1;text-decoration:none">📊 知识点分析 →</a>
+  </div>
+ <script src="math-question-bank.js"></script>
+ <script>
+   (function () {
+    var topicToWeakness = {
+      "\u5C0F\u6570\u52A0\u51CF": "\u52A0\u6CD5",
+      "\u5C0F\u6570\u4E58\u9664": "\u4E58\u6CD5",
+      "\u5206\u6570\u52A0\u51CF": "\u5206\u6570",
+      "\u5206\u6570\u4E58\u9664": "\u5206\u6570",
+      "\u5206\u6570\u6DF7\u5408\u8FD0\u7B97": "\u5206\u6570",
+      "\u7B80\u6613\u65B9\u7A0B": "\u65B9\u7A0B",
+      "\u591A\u8FB9\u5F62\u9762\u79EF": "\u4E58\u6CD5",
+      "\u56E0\u6570\u4E0E\u500D\u6570": "\u4E58\u6CD5",
+      "\u4F53\u79EF\u4E0E\u5BB9\u79EF": "\u4E58\u6CD5",
+      "\u767E\u5206\u6570": "\u4E58\u6CD5",
+      "\u5706\u4E0E\u6247\u5F62": "\u4E58\u6CD5",
+      "\u6BD4\u4F8B": "\u9664\u6CD5",
+      "\u8D1F\u6570": "\u51CF\u6CD5",
+      "\u5706\u67F1\u4E0E\u5706\u9525": "\u4E58\u6CD5",
+      "\u6709\u7406\u6570\u8FD0\u7B97": "\u52A0\u6CD5",
+      "\u6574\u5F0F\u52A0\u51CF": "\u52A0\u6CD5",
+      "\u4E00\u5143\u4E00\u6B21\u65B9\u7A0B": "\u65B9\u7A0B",
+      "\u4E8C\u5143\u4E00\u6B21\u65B9\u7A0B\u7EC4": "\u65B9\u7A0B",
+      "\u4E00\u5143\u4E00\u6B21\u4E0D\u7B49\u5F0F": "\u65B9\u7A0B",
+      "\u51E0\u4F55\u521D\u6B65": "\u52A0\u6CD5"
+    };
+     "use strict";
+ 
+     /* ---- state ---- */
+     var GRADE_KEY = "mathGameGrade";
+         var weaknessToTopics = {
+      "\u52A0\u6CD5": ["\u5C0F\u6570\u52A0\u51CF", "\u6709\u7406\u6570\u8FD0\u7B97", "\u6574\u5F0F\u52A0\u51CF", "\u51E0\u4F55\u521D\u6B65"],
+      "\u51CF\u6CD5": ["\u8D1F\u6570"],
+      "\u4E58\u6CD5": ["\u5C0F\u6570\u4E58\u9664", "\u591A\u8FB9\u5F62\u9762\u79EF", "\u56E0\u6570\u4E0E\u500D\u6570", "\u4F53\u79EF\u4E0E\u5BB9\u79EF", "\u767E\u5206\u6570", "\u5706\u4E0E\u6247\u5F62", "\u5706\u67F1\u4E0E\u5706\u9525"],
+      "\u9664\u6CD5": ["\u6BD4\u4F8B"],
+      "\u5206\u6570": ["\u5206\u6570\u52A0\u51CF", "\u5206\u6570\u4E58\u9664", "\u5206\u6570\u6DF7\u5408\u8FD0\u7B97"],
+      "\u65B9\u7A0B": ["\u7B80\u6613\u65B9\u7A0B", "\u4E00\u5143\u4E00\u6B21\u65B9\u7A0B", "\u4E8C\u5143\u4E00\u6B21\u65B9\u7A0B\u7EC4", "\u4E00\u5143\u4E00\u6B21\u4E0D\u7B49\u5F0F"]
+    };
+    var grade = parseInt(localStorage.getItem(GRADE_KEY)) || 5;
+    var urlGrade = new URLSearchParams(window.location.search).get("grade");
+    if (urlGrade) { grade = parseInt(urlGrade); if (grade >= 5 && grade <= 7) localStorage.setItem(GRADE_KEY, String(grade)); }
+     var questions = [];
+     var score = 0;
+    var totalQ = 0;
+    var currentQ = null;
+     var answered = false;
+ 
+     /* ---- DOM ---- */
+     var qText       = document.getElementById("questionText");
+     var topicTag    = document.getElementById("topicTag");
+     var answerInput = document.getElementById("answerInput");
+     var submitBtn   = document.getElementById("submitBtn");
+     var feedback    = document.getElementById("feedback");
+     var correctAns  = document.getElementById("correctAnswer");
+     var nextBtn     = document.getElementById("nextBtn");
+     var scoreBadge  = document.getElementById("scoreBadge");
+     var gradeBadge  = document.getElementById("gradeBadge");
+     var progressFill = document.getElementById("progressFill");
+     var progressLabel = document.getElementById("progressLabel");
+     var gradeModal  = document.getElementById("gradeModal");
+ 
+     /* ---- load questions by grade ---- */
+     function loadGrade(g) {
+       grade = g;
+       localStorage.setItem(GRADE_KEY, String(g));
+       gradeBadge.textContent = "\u5E74\u7EA7 " + g + " \u25BC";
+       var idStart = g === 5 ? 1 : (g === 6 ? 41 : 72);
+       var idEnd   = g === 5 ? 40 : (g === 6 ? 71 : 105);
+       questions = mathQuestions.filter(function (q) { return q.id >= idStart && q.id <= idEnd; });
+      /* dynamic pick */
+       totalQ = 0;
+       score = 0;
+       scoreBadge.textContent = "\u2B50 0";
+       answered = false;
+       nextBtn.className = "btn-next";
+       feedback.className = "feedback";
+       feedback.style.display = "none";
+       correctAns.className = "correct-answer";
+       showQuestion();
+     }
+ 
+     }
+ 
+     function pickQuestion() {
+      var weakData = {};
+      try {
+        var uid = parseInt(localStorage.getItem("currentUserId")) || 1;
+        var raw = localStorage.getItem("weakness_" + uid);
+        if (raw) weakData = JSON.parse(raw);
+      } catch (e) {}
+      var weakestKey = null, maxCount = 0;
+      for (var k in weakData) {
+        if (weakData.hasOwnProperty(k) && weakData[k] > maxCount) {
+          maxCount = weakData[k]; weakestKey = k;
+        }
+      }
+      var candidates = null;
+      if (weakestKey && maxCount > 0 && Math.random() < 0.7) {
+        var topics = weaknessToTopics[weakestKey] || [];
+        candidates = questions.filter(function(q) { return topics.indexOf(q.topic) !== -1; });
+      }
+      if (!candidates || candidates.length === 0) candidates = questions;
+      return candidates[Math.floor(Math.random() * candidates.length)];
+    }
+    function showQuestion() {
+      var q = pickQuestion(); currentQ = q;
+       qText.textContent = q.question;
+       topicTag.textContent = q.topic;
+       answerInput.value = "";
+       answerInput.disabled = false;
+       answerInput.className = "";
+       submitBtn.disabled = false;
+       feedback.className = "feedback";
+       feedback.style.display = "none";
+       correctAns.className = "correct-answer";
+       nextBtn.className = "btn-next";
+       answerInput.focus();
+       updateProgress();
+       /* force reflow for animation */
+       void qText.offsetWidth;
+     }
+ 
+     function updateProgress() {
+       var done = totalQ;
+       var pct = Math.min((done / 20) * 100, 100);
+       progressFill.style.width = pct + "%";
+       progressLabel.textContent = done + " \u9898";
+     }
+ 
+     /* ---- submit ---- */
+     function submitAnswer() {
+       if (answered) return;
+       var val = answerInput.value.trim();
+       if (!val) return;
+ 
+      var q = currentQ;
+       var isCorrect = normalize(val) === normalize(q.answer);
+       answered = true;
+       answerInput.disabled = true;
+       submitBtn.disabled = true;
+       totalQ++;
+ 
+       if (isCorrect) {
+         score += 10;
+         scoreBadge.textContent = "\u2B50 " + score;
+         answerInput.className = "correct";
+         feedback.textContent = "\uD83C\uDF89 \u7B54\u5BF9\u4E86\uFF01\uFF0B10\u5206";
+         feedback.className = "feedback ok show";
+         nextBtn.textContent = "\u2192 \u4E0B\u4E00\u9898";
+         nextBtn.className = "btn-next show";
+       } else {
+         answerInput.className = "wrong";
+         feedback.textContent = "\u274C \u7B54\u9519\u4E86\uFF0C\u518D\u63A5\u518D\u5389\uFF01";
+         feedback.className = "feedback fail show";
+         correctAns.innerHTML = "\u6B63\u786E\u7B54\u6848\uFF1A<strong>" + q.answer + "</strong>";
+         correctAns.className = "correct-answer show";
+          saveWrongAnswer(q.question, val, q.answer, q.topic, grade);
+          updateWeakness(q.topic);
+         nextBtn.textContent = "\u2192 \u4E0B\u4E00\u9898";
+         nextBtn.className = "btn-next show";
+       }
+       updateProgress();
+       saveScore();
+     }
+ 
+     function normalize(s) {
+       return s.trim().replace(/\s+/g, "");
+     }
+ 
+     /* ---- save score ---- */
+     function saveScore() {
+       try {
+         var key = "mathGameScore_" + grade + "_" + (parseInt(localStorage.getItem("currentUserId")) || 1);
+         var best = parseInt(localStorage.getItem(key)) || 0;
+         if (score > best) {
+           localStorage.setItem(key, String(score));
+         }
+       } catch (e) { /* ignore */ }
+     }
+ 
+     /* ---- events ---- */
+     answerInput.addEventListener("keydown", function (e) {
+       if (e.key === "Enter") submitAnswer();
+     });
+     submitBtn.addEventListener("click", submitAnswer);
+     nextBtn.addEventListener("click", function () {
+       showQuestion();
+     });
+ 
+     /* ---- grade modal ---- */
+     gradeBadge.addEventListener("click", function () {
+       gradeModal.classList.add("show");
+     });
+     document.getElementById("modalClose").addEventListener("click", function () {
+       gradeModal.classList.remove("show");
+     });
+     gradeModal.addEventListener("click", function (e) {
+       if (e.target === gradeModal) gradeModal.classList.remove("show");
+     });
+     [].forEach.call(document.querySelectorAll(".modal-btn[data-grade]"), function (btn) {
+       btn.addEventListener("click", function () {
+         gradeModal.classList.remove("show");
+         loadGrade(parseInt(btn.getAttribute("data-grade")));
+       });
+     });
+ 
+     /* ---- init ---- */
+     loadGrade(grade);
+       /* ---- save wrong answer ---- */
+    function updateWeakness(topic) {
+      try {
+        var wk = topicToWeakness[topic] || "\u52A0\u6CD5";
+        var uid = parseInt(localStorage.getItem("currentUserId")) || 1;
+        var key = "weakness_" + uid;
+        var data = {};
+        var raw = localStorage.getItem(key);
+        if (raw) data = JSON.parse(raw);
+        data[wk] = (data[wk] || 0) + 1;
+        localStorage.setItem(key, JSON.stringify(data));
+      } catch (e) { /* ignore */ }
+    }
+
+    function saveWrongAnswer(question, userAnswer, correctAnswer, topic, grade) {
+      try {
+        var uid = parseInt(localStorage.getItem("currentUserId")) || 1;
+        var key = "wrongAnswers_mathGame_" + uid;
+        var stored = [];
+        var raw = localStorage.getItem(key);
+        if (raw) stored = JSON.parse(raw);
+        stored.push({
+          question: question,
+          userAnswer: userAnswer,
+          correctAnswer: correctAnswer,
+          topic: topic,
+          grade: grade,
+          time: Date.now()
+        });
+        localStorage.setItem(key, JSON.stringify(stored));
+      } catch (e) { /* ignore */ }
+    }
+  })();
+ </script>
+ </body>
+ </html>
+
+
+
+
+
+
+
+

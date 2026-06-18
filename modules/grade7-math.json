@@ -1,0 +1,2802 @@
+[
+  {
+    "id": 1,
+    "question": "(-3) + (-1) = ?",
+    "answer": "-4",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 2,
+    "question": "(-2)² = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 3,
+    "question": "4 + (-4) = ?",
+    "answer": "0",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 4,
+    "question": "(-1) × (-4) = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 5,
+    "question": "(-7) + (-8) = ?",
+    "answer": "-15",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 6,
+    "question": "(-9) - (-5) = ?",
+    "answer": "-4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 7,
+    "question": "(-3) × 7 = ?",
+    "answer": "-21",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 8,
+    "question": "(-9) - (-3) = ?",
+    "answer": "-6",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 9,
+    "question": "7 + (-5) = ?",
+    "answer": "2",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 10,
+    "question": "(-5)² = ?",
+    "answer": "25",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 11,
+    "question": "6 + (-8) = ?",
+    "answer": "-2",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 12,
+    "question": "(-3) - (-1) = ?",
+    "answer": "-2",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 13,
+    "question": "|5| + |-4| = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 14,
+    "question": "|5| + |-1| = ?",
+    "answer": "6",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 15,
+    "question": "|6| + |-1| = ?",
+    "answer": "7",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 16,
+    "question": "(-8) - (-3) = ?",
+    "answer": "-5",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 17,
+    "question": "(-2) × (-6) = ?",
+    "answer": "12",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 18,
+    "question": "4 + (-7) = ?",
+    "answer": "-3",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 19,
+    "question": "(-9) × (-2) = ?",
+    "answer": "18",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 20,
+    "question": "(-3) × 5 = ?",
+    "answer": "-15",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 21,
+    "question": "(-2) + (-4) = ?",
+    "answer": "-6",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 22,
+    "question": "(-3)² = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 23,
+    "question": "(-4)² = ?",
+    "answer": "16",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 24,
+    "question": "(-7) × 1 = ?",
+    "answer": "-7",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 25,
+    "question": "|9| + |-8| = ?",
+    "answer": "17",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 26,
+    "question": "|5| + |-4| = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 27,
+    "question": "3 + (-3) = ?",
+    "answer": "0",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 28,
+    "question": "(-6) + (-4) = ?",
+    "answer": "-10",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 29,
+    "question": "(-3)² = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 30,
+    "question": "(-3) × (-8) = ?",
+    "answer": "24",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 31,
+    "question": "(-9) × 6 = ?",
+    "answer": "-54",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 32,
+    "question": "6 + (-3) = ?",
+    "answer": "3",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 33,
+    "question": "(-4)² = ?",
+    "answer": "16",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 34,
+    "question": "5 + (-2) = ?",
+    "answer": "3",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 35,
+    "question": "|3| + |-5| = ?",
+    "answer": "8",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 36,
+    "question": "(-5) + (-2) = ?",
+    "answer": "-7",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 37,
+    "question": "4 + (-8) = ?",
+    "answer": "-4",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 38,
+    "question": "(-3)² = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 39,
+    "question": "(-4) × (-6) = ?",
+    "answer": "24",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 40,
+    "question": "(-9) × 7 = ?",
+    "answer": "-63",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 41,
+    "question": "|5| + |-3| = ?",
+    "answer": "8",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 42,
+    "question": "(-9) × 3 = ?",
+    "answer": "-27",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 43,
+    "question": "(-6) × (-6) = ?",
+    "answer": "36",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 44,
+    "question": "(-4) + (-1) = ?",
+    "answer": "-5",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 45,
+    "question": "(-7) + (-8) = ?",
+    "answer": "-15",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 46,
+    "question": "(-9) × (-8) = ?",
+    "answer": "72",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 47,
+    "question": "8 + (-4) = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 48,
+    "question": "8 + (-5) = ?",
+    "answer": "3",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 49,
+    "question": "(-2) ÷ 2 = ?",
+    "answer": "-1",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 50,
+    "question": "(-3) - (-1) = ?",
+    "answer": "-2",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 51,
+    "question": "(-4) × (-6) = ?",
+    "answer": "24",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 52,
+    "question": "4 + (-9) = ?",
+    "answer": "-5",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 53,
+    "question": "|8| + |-3| = ?",
+    "answer": "11",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 54,
+    "question": "(-3) + (-7) = ?",
+    "answer": "-10",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 55,
+    "question": "(-5) × 7 = ?",
+    "answer": "-35",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 56,
+    "question": "(-3) × (-9) = ?",
+    "answer": "27",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 57,
+    "question": "(-4)² = ?",
+    "answer": "16",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 58,
+    "question": "(-4)² = ?",
+    "answer": "16",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 59,
+    "question": "(-2) × (-8) = ?",
+    "answer": "16",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 60,
+    "question": "(-3)² = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 61,
+    "question": "(-3) + (-5) = ?",
+    "answer": "-8",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 62,
+    "question": "(-4) × (-9) = ?",
+    "answer": "36",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 63,
+    "question": "2 + (-1) = ?",
+    "answer": "1",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 64,
+    "question": "3 + (-6) = ?",
+    "answer": "-3",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 65,
+    "question": "(-5)² = ?",
+    "answer": "25",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 66,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 67,
+    "question": "(-7) - (-3) = ?",
+    "answer": "-4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 68,
+    "question": "(-1) × (-6) = ?",
+    "answer": "6",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 69,
+    "question": "(-1) × (-6) = ?",
+    "answer": "6",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 70,
+    "question": "(-4)² = ?",
+    "answer": "16",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 71,
+    "question": "(-2)² = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 72,
+    "question": "(-4) - (-3) = ?",
+    "answer": "-1",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 73,
+    "question": "(-4) × 8 = ?",
+    "answer": "-32",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 74,
+    "question": "(-5) × 4 = ?",
+    "answer": "-20",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 75,
+    "question": "(-3)² = ?",
+    "answer": "9",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 76,
+    "question": "(-2)² = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 77,
+    "question": "(-4) × (-8) = ?",
+    "answer": "32",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 78,
+    "question": "(-3) - (-1) = ?",
+    "answer": "-2",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 79,
+    "question": "(-2)² = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 80,
+    "question": "8 + (-3) = ?",
+    "answer": "5",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 81,
+    "question": "(-5) + (-6) = ?",
+    "answer": "-11",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 82,
+    "question": "|5| + |-7| = ?",
+    "answer": "12",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 83,
+    "question": "|7| + |-1| = ?",
+    "answer": "8",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 84,
+    "question": "|9| + |-8| = ?",
+    "answer": "17",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 85,
+    "question": "(-4) × (-9) = ?",
+    "answer": "36",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 86,
+    "question": "(-8) × (-4) = ?",
+    "answer": "32",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 87,
+    "question": "(-2) × (-3) = ?",
+    "answer": "6",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 88,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 89,
+    "question": "(-2)² = ?",
+    "answer": "4",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 90,
+    "question": "3 + (-2) = ?",
+    "answer": "1",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 91,
+    "question": "(-2) + (-6) = ?",
+    "answer": "-8",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 92,
+    "question": "|6| + |-8| = ?",
+    "answer": "14",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 93,
+    "question": "(-8) - (-7) = ?",
+    "answer": "-1",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 94,
+    "question": "(-5)² = ?",
+    "answer": "25",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 95,
+    "question": "4 + (-3) = ?",
+    "answer": "1",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 96,
+    "question": "(-5) × (-6) = ?",
+    "answer": "30",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 97,
+    "question": "(-7) × (-8) = ?",
+    "answer": "56",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 98,
+    "question": "(-2) - (-1) = ?",
+    "answer": "-1",
+    "category": "有理数",
+    "difficulty": 2
+  },
+  {
+    "id": 99,
+    "question": "(-7) × 6 = ?",
+    "answer": "-42",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 100,
+    "question": "9 + (-3) = ?",
+    "answer": "6",
+    "category": "有理数",
+    "difficulty": 1
+  },
+  {
+    "id": 101,
+    "question": "4b - 2b = ?",
+    "answer": "2b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 102,
+    "question": "2a + 5a = ?",
+    "answer": "7a",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 103,
+    "question": "2(4b+4) + 3(b+3) = ?",
+    "answer": "11b+17",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 104,
+    "question": "9b - 7b = ?",
+    "answer": "2b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 105,
+    "question": "7b - 3b = ?",
+    "answer": "4b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 106,
+    "question": "8b - 5b = ?",
+    "answer": "3b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 107,
+    "question": "7x - 4x = ?",
+    "answer": "3x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 108,
+    "question": "2(5a+1) + 3(a+1) = ?",
+    "answer": "13a+5",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 109,
+    "question": "2(3a+2) + 3(a+1) = ?",
+    "answer": "9a+7",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 110,
+    "question": "7a + 1a = ?",
+    "answer": "8a",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 111,
+    "question": "2(2a+5) + 3(a+5) = ?",
+    "answer": "7a+25",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 112,
+    "question": "化简 4y - 4y + 8 = ?",
+    "answer": "8y",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 113,
+    "question": "(1b+3) - (1b+2) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 114,
+    "question": "化简 4a - 5a + 9 = ?",
+    "answer": "8a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 115,
+    "question": "2(4x+3) + 3(x+3) = ?",
+    "answer": "1x+15",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 116,
+    "question": "(1y+4) - (1y+3) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 117,
+    "question": "化简 4a - 1a + 5 = ?",
+    "answer": "8a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 118,
+    "question": "化简 4x - 5x + 9 = ?",
+    "answer": "8x",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 119,
+    "question": "化简 2a - 3a + 5 = ?",
+    "answer": "4a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 120,
+    "question": "2(2y+3) + 3(y+3) = ?",
+    "answer": "7y+15",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 121,
+    "question": "(5a+6) - (5a+5) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 122,
+    "question": "9a - 1a = ?",
+    "answer": "8a",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 123,
+    "question": "3(a+4) - 2a = ?",
+    "answer": "a+12",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 124,
+    "question": "9y + 6y = ?",
+    "answer": "15y",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 125,
+    "question": "化简 4a - 3a + 7 = ?",
+    "answer": "8a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 126,
+    "question": "2(5y+1) + 3(y+1) = ?",
+    "answer": "13y+5",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 127,
+    "question": "2(5a+3) + 3(a+3) = ?",
+    "answer": "13a+15",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 128,
+    "question": "3b - 2b = ?",
+    "answer": "1b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 129,
+    "question": "4b - 2b = ?",
+    "answer": "2b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 130,
+    "question": "3y - 2y = ?",
+    "answer": "1y",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 131,
+    "question": "化简 1x - 4x + 5 = ?",
+    "answer": "2x",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 132,
+    "question": "3(b+1) - 2b = ?",
+    "answer": "b+3",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 133,
+    "question": "2(4a+2) + 3(a+1) = ?",
+    "answer": "11a+7",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 134,
+    "question": "9b - 8b = ?",
+    "answer": "1b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 135,
+    "question": "6y + 3y = ?",
+    "answer": "9y",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 136,
+    "question": "(3b+5) - (3b+4) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 137,
+    "question": "3(y+3) - 2y = ?",
+    "answer": "y+9",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 138,
+    "question": "3(y+1) - 2y = ?",
+    "answer": "y+3",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 139,
+    "question": "(5a+3) - (5a+2) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 140,
+    "question": "2(3x+5) + 3(x+5) = ?",
+    "answer": "9x+25",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 141,
+    "question": "8b + 2b = ?",
+    "answer": "10b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 142,
+    "question": "3(y+5) - 2y = ?",
+    "answer": "y+15",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 143,
+    "question": "(1y+5) - (1y+4) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 144,
+    "question": "(3b+4) - (3b+3) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 145,
+    "question": "2(2x+4) + 3(x+3) = ?",
+    "answer": "7x+17",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 146,
+    "question": "2(1a+3) + 3(a+3) = ?",
+    "answer": "5a+15",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 147,
+    "question": "3(a+1) - 2a = ?",
+    "answer": "a+3",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 148,
+    "question": "化简 1b - 1b + 2 = ?",
+    "answer": "2b",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 149,
+    "question": "2(4b+5) + 3(b+5) = ?",
+    "answer": "11b+25",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 150,
+    "question": "2(3a+4) + 3(a+3) = ?",
+    "answer": "9a+17",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 151,
+    "question": "9x - 3x = ?",
+    "answer": "6x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 152,
+    "question": "3(x+5) - 2x = ?",
+    "answer": "x+15",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 153,
+    "question": "9x + 9x = ?",
+    "answer": "18x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 154,
+    "question": "3(y+5) - 2y = ?",
+    "answer": "y+15",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 155,
+    "question": "(3y+1) - (3y+0) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 156,
+    "question": "化简 1a - 2a + 3 = ?",
+    "answer": "2a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 157,
+    "question": "3(y+2) - 2y = ?",
+    "answer": "y+6",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 158,
+    "question": "1x + 1x = ?",
+    "answer": "2x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 159,
+    "question": "化简 1a - 4a + 5 = ?",
+    "answer": "2a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 160,
+    "question": "2a + 1a = ?",
+    "answer": "3a",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 161,
+    "question": "3(b+1) - 2b = ?",
+    "answer": "b+3",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 162,
+    "question": "3(x+3) - 2x = ?",
+    "answer": "x+9",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 163,
+    "question": "6x + 7x = ?",
+    "answer": "13x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 164,
+    "question": "(6b+3) - (6b+2) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 165,
+    "question": "(4y+5) - (4y+4) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 166,
+    "question": "3(y+2) - 2y = ?",
+    "answer": "y+6",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 167,
+    "question": "(4a+6) - (4a+5) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 168,
+    "question": "2(2y+1) + 3(y+1) = ?",
+    "answer": "7y+5",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 169,
+    "question": "3(b+5) - 2b = ?",
+    "answer": "b+15",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 170,
+    "question": "2(4b+3) + 3(b+3) = ?",
+    "answer": "11b+15",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 171,
+    "question": "3x + 4x = ?",
+    "answer": "7x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 172,
+    "question": "化简 5y - 2y + 7 = ?",
+    "answer": "10y",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 173,
+    "question": "(1a+6) - (1a+5) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 174,
+    "question": "化简 4y - 3y + 7 = ?",
+    "answer": "8y",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 175,
+    "question": "5x + 6x = ?",
+    "answer": "11x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 176,
+    "question": "9y - 2y = ?",
+    "answer": "7y",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 177,
+    "question": "化简 1b - 5b + 6 = ?",
+    "answer": "2b",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 178,
+    "question": "3b + 8b = ?",
+    "answer": "11b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 179,
+    "question": "2b + 9b = ?",
+    "answer": "11b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 180,
+    "question": "化简 1y - 3y + 4 = ?",
+    "answer": "2y",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 181,
+    "question": "6a + 7a = ?",
+    "answer": "13a",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 182,
+    "question": "6b + 3b = ?",
+    "answer": "9b",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 183,
+    "question": "2(2a+1) + 3(a+1) = ?",
+    "answer": "7a+5",
+    "category": "整式",
+    "difficulty": 3
+  },
+  {
+    "id": 184,
+    "question": "化简 1y - 3y + 4 = ?",
+    "answer": "2y",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 185,
+    "question": "3(y+4) - 2y = ?",
+    "answer": "y+12",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 186,
+    "question": "化简 1a - 1a + 2 = ?",
+    "answer": "2a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 187,
+    "question": "化简 3a - 3a + 6 = ?",
+    "answer": "6a",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 188,
+    "question": "(5a+3) - (5a+2) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 189,
+    "question": "(3x+6) - (3x+5) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 190,
+    "question": "3(a+2) - 2a = ?",
+    "answer": "a+6",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 191,
+    "question": "化简 5y - 2y + 7 = ?",
+    "answer": "10y",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 192,
+    "question": "(6y+1) - (6y+0) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 193,
+    "question": "化简 5b - 4b + 9 = ?",
+    "answer": "10b",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 194,
+    "question": "3(b+2) - 2b = ?",
+    "answer": "b+6",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 195,
+    "question": "(4b+3) - (4b+2) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 196,
+    "question": "化简 1x - 5x + 6 = ?",
+    "answer": "2x",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 197,
+    "question": "3(b+5) - 2b = ?",
+    "answer": "b+15",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 198,
+    "question": "(3x+2) - (3x+1) = ?",
+    "answer": "1",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 199,
+    "question": "4x + 1x = ?",
+    "answer": "5x",
+    "category": "整式",
+    "difficulty": 1
+  },
+  {
+    "id": 200,
+    "question": "3(a+4) - 2a = ?",
+    "answer": "a+12",
+    "category": "整式",
+    "difficulty": 2
+  },
+  {
+    "id": 201,
+    "question": "2x + 3 = 19，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 202,
+    "question": "3(x-1) - 2 = 4，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 203,
+    "question": "5x + 2 = 3x + 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 204,
+    "question": "3(x-1) - 2 = 7，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 205,
+    "question": "3(x-1) - 2 = 10，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 206,
+    "question": "7x - 3 = 4x + 9，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 207,
+    "question": "3x - 7 = 5，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 208,
+    "question": "7x - 3 = 4x + 6，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 209,
+    "question": "2x/3 = 2，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 210,
+    "question": "3x - 7 = 5，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 211,
+    "question": "3(x-1) - 2 = 10，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 212,
+    "question": "2x + 3 = 21，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 213,
+    "question": "4(x - 2) = 0，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 214,
+    "question": "3(x-1) - 2 = 7，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 215,
+    "question": "2x + 3 = 21，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 216,
+    "question": "2x + 3 = 13，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 217,
+    "question": "4(x - 2) = 0，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 218,
+    "question": "3(x-1) - 2 = 1，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 219,
+    "question": "3x - 7 = 14，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 220,
+    "question": "2x + 3 = 17，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 221,
+    "question": "2x/3 = 2，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 222,
+    "question": "7x - 3 = 4x + 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 223,
+    "question": "7x - 3 = 4x + 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 224,
+    "question": "2x + 3 = 11，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 225,
+    "question": "2x + 3 = 15，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 226,
+    "question": "3x - 7 = 14，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 227,
+    "question": "5x + 2 = 3x + 18，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 228,
+    "question": "4(x - 2) = 4，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 229,
+    "question": "7x - 3 = 4x + 21，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 230,
+    "question": "3(x-1) - 2 = 1，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 231,
+    "question": "3(x-1) - 2 = 1，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 232,
+    "question": "2x + 3 = 17，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 233,
+    "question": "2x + 3 = 17，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 234,
+    "question": "3x - 7 = 20，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 235,
+    "question": "4(x - 2) = 16，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 236,
+    "question": "4(x - 2) = 4，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 237,
+    "question": "3x - 7 = 20，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 238,
+    "question": "7x - 3 = 4x + 24，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 239,
+    "question": "7x - 3 = 4x + 15，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 240,
+    "question": "3(x-1) - 2 = 7，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 241,
+    "question": "3x - 7 = 2，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 242,
+    "question": "3x - 7 = 2，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 243,
+    "question": "4(x - 2) = 8，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 244,
+    "question": "2x + 3 = 11，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 245,
+    "question": "3x - 7 = 17，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 246,
+    "question": "4(x - 2) = 16，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 247,
+    "question": "3(x-1) - 2 = 10，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 248,
+    "question": "7x - 3 = 4x + 24，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 249,
+    "question": "2x + 3 = 15，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 250,
+    "question": "2x/3 = 5.333333333333333，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 251,
+    "question": "3(x-1) - 2 = 1，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 252,
+    "question": "7x - 3 = 4x + 24，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 253,
+    "question": "7x - 3 = 4x + 6，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 254,
+    "question": "2x + 3 = 11，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 255,
+    "question": "2x + 3 = 13，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 256,
+    "question": "3x - 7 = 17，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 257,
+    "question": "2x/3 = 2.6666666666666665，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 258,
+    "question": "2x + 3 = 11，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 259,
+    "question": "2x/3 = 3.3333333333333335，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 260,
+    "question": "4(x - 2) = 0，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 261,
+    "question": "4(x - 2) = 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 262,
+    "question": "4(x - 2) = 0，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 263,
+    "question": "4(x - 2) = 20，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 264,
+    "question": "7x - 3 = 4x + 6，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 265,
+    "question": "3x - 7 = 17，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 266,
+    "question": "4(x - 2) = 16，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 267,
+    "question": "3(x-1) - 2 = 13，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 268,
+    "question": "3(x-1) - 2 = 13，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 269,
+    "question": "7x - 3 = 4x + 24，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 270,
+    "question": "5x + 2 = 3x + 16，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 271,
+    "question": "5x + 2 = 3x + 10，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 272,
+    "question": "4(x - 2) = 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 273,
+    "question": "4(x - 2) = 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 274,
+    "question": "2x + 3 = 15，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 275,
+    "question": "7x - 3 = 4x + 12，x=?",
+    "answer": "5",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 276,
+    "question": "5x + 2 = 3x + 8，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 277,
+    "question": "3x - 7 = 2，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 278,
+    "question": "7x - 3 = 4x + 6，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 279,
+    "question": "3x - 7 = 20，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 280,
+    "question": "4(x - 2) = 20，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 281,
+    "question": "3(x-1) - 2 = 13，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 282,
+    "question": "3(x-1) - 2 = 13，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 283,
+    "question": "3(x-1) - 2 = 1，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 284,
+    "question": "3(x-1) - 2 = 4，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 285,
+    "question": "4(x - 2) = 4，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 286,
+    "question": "3(x-1) - 2 = 7，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 287,
+    "question": "3x - 7 = 2，x=?",
+    "answer": "3",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 288,
+    "question": "7x - 3 = 4x + 24，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 289,
+    "question": "5x + 2 = 3x + 14，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 290,
+    "question": "3x - 7 = 14，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 291,
+    "question": "2x + 3 = 21，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 292,
+    "question": "3x - 7 = 11，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 293,
+    "question": "2x/3 = 5.333333333333333，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 294,
+    "question": "2x/3 = 4.666666666666667，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 295,
+    "question": "2x + 3 = 21，x=?",
+    "answer": "9",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 296,
+    "question": "2x + 3 = 17，x=?",
+    "answer": "7",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 297,
+    "question": "2x + 3 = 19，x=?",
+    "answer": "8",
+    "category": "方程",
+    "difficulty": 1
+  },
+  {
+    "id": 298,
+    "question": "3(x-1) - 2 = 1，x=?",
+    "answer": "2",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 299,
+    "question": "3(x-1) - 2 = 13，x=?",
+    "answer": "6",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 300,
+    "question": "2x/3 = 2.6666666666666665，x=?",
+    "answer": "4",
+    "category": "方程",
+    "difficulty": 2
+  },
+  {
+    "id": 301,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 302,
+    "question": "一个角46°，它的补角是多少度？",
+    "answer": "134",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 303,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 304,
+    "question": "一个角58°，它的余角是多少度？",
+    "answer": "32",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 305,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 306,
+    "question": "一个角71°，它的补角是多少度？",
+    "answer": "109",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 307,
+    "question": "一个角65°，它的余角是多少度？",
+    "answer": "25",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 308,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 309,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 310,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 311,
+    "question": "平行四边形底10cm，高5cm，面积＝？",
+    "answer": "50",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 312,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 313,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 314,
+    "question": "平行四边形底8cm，高8cm，面积＝？",
+    "answer": "64",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 315,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 316,
+    "question": "一个角69°，它的补角是多少度？",
+    "answer": "111",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 317,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 318,
+    "question": "一个角59°，它的余角是多少度？",
+    "answer": "31",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 319,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 320,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 321,
+    "question": "一个角67°，它的余角是多少度？",
+    "answer": "23",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 322,
+    "question": "一个角37°，它的补角是多少度？",
+    "answer": "143",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 323,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 324,
+    "question": "平行四边形底9cm，高6cm，面积＝？",
+    "answer": "54",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 325,
+    "question": "三角形底9cm，高8cm，面积＝？",
+    "answer": "36",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 326,
+    "question": "三角形底7cm，高6cm，面积＝？",
+    "answer": "21",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 327,
+    "question": "平行四边形底8cm，高6cm，面积＝？",
+    "answer": "48",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 328,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 329,
+    "question": "一个角62°，它的补角是多少度？",
+    "answer": "118",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 330,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 331,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 332,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 333,
+    "question": "三角形底9cm，高3cm，面积＝？",
+    "answer": "13.5",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 334,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 335,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 336,
+    "question": "平行四边形底6cm，高8cm，面积＝？",
+    "answer": "48",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 337,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 338,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 339,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 340,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 341,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 342,
+    "question": "平行四边形底5cm，高5cm，面积＝？",
+    "answer": "25",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 343,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 344,
+    "question": "一个角53°，它的补角是多少度？",
+    "answer": "127",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 345,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 346,
+    "question": "一个角70°，它的补角是多少度？",
+    "answer": "110",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 347,
+    "question": "一个角72°，它的余角是多少度？",
+    "answer": "18",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 348,
+    "question": "一个角42°，它的补角是多少度？",
+    "answer": "138",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 349,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 350,
+    "question": "平行四边形底7cm，高6cm，面积＝？",
+    "answer": "42",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 351,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 352,
+    "question": "平行四边形底4cm，高7cm，面积＝？",
+    "answer": "28",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 353,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 354,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 355,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 356,
+    "question": "一个角74°，它的补角是多少度？",
+    "answer": "106",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 357,
+    "question": "一个角74°，它的补角是多少度？",
+    "answer": "106",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 358,
+    "question": "三角形底4cm，高6cm，面积＝？",
+    "answer": "12",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 359,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 360,
+    "question": "一个角58°，它的补角是多少度？",
+    "answer": "122",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 361,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 362,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 363,
+    "question": "一个角38°，它的余角是多少度？",
+    "answer": "52",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 364,
+    "question": "平行四边形底9cm，高3cm，面积＝？",
+    "answer": "27",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 365,
+    "question": "一个角33°，它的余角是多少度？",
+    "answer": "57",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 366,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 367,
+    "question": "平行四边形底4cm，高7cm，面积＝？",
+    "answer": "28",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 368,
+    "question": "三角形底10cm，高8cm，面积＝？",
+    "answer": "40",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 369,
+    "question": "平行四边形底4cm，高4cm，面积＝？",
+    "answer": "16",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 370,
+    "question": "平行四边形底10cm，高4cm，面积＝？",
+    "answer": "40",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 371,
+    "question": "平行四边形底6cm，高6cm，面积＝？",
+    "answer": "36",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 372,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 373,
+    "question": "平行四边形底4cm，高5cm，面积＝？",
+    "answer": "20",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 374,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 375,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 376,
+    "question": "一个角36°，它的余角是多少度？",
+    "answer": "54",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 377,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 378,
+    "question": "一个角34°，它的余角是多少度？",
+    "answer": "56",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 379,
+    "question": "平行四边形底5cm，高8cm，面积＝？",
+    "answer": "40",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 380,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 381,
+    "question": "三角形底8cm，高4cm，面积＝？",
+    "answer": "16",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 382,
+    "question": "一个角39°，它的余角是多少度？",
+    "answer": "51",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 383,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 384,
+    "question": "平行四边形底4cm，高8cm，面积＝？",
+    "answer": "32",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 385,
+    "question": "一个角62°，它的余角是多少度？",
+    "answer": "28",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 386,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 387,
+    "question": "一个角39°，它的补角是多少度？",
+    "answer": "141",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 388,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 389,
+    "question": "一个角45°，它的余角是多少度？",
+    "answer": "45",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 390,
+    "question": "一个角52°，它的余角是多少度？",
+    "answer": "38",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 391,
+    "question": "三角形底9cm，高6cm，面积＝？",
+    "answer": "27",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 392,
+    "question": "平角是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 393,
+    "question": "一个角38°，它的余角是多少度？",
+    "answer": "52",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 394,
+    "question": "三角形底6cm，高3cm，面积＝？",
+    "answer": "9",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 395,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 396,
+    "question": "平行四边形底8cm，高3cm，面积＝？",
+    "answer": "24",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 397,
+    "question": "两条直线相交，有几对对顶角？",
+    "answer": "2",
+    "category": "几何",
+    "difficulty": 2
+  },
+  {
+    "id": 398,
+    "question": "直角是多少度？",
+    "answer": "90",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 399,
+    "question": "一个角40°，它的补角是多少度？",
+    "answer": "140",
+    "category": "几何",
+    "difficulty": 1
+  },
+  {
+    "id": 400,
+    "question": "三角形内角和是多少度？",
+    "answer": "180",
+    "category": "几何",
+    "difficulty": 1
+  }
+]

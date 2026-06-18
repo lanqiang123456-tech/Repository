@@ -1,0 +1,202 @@
+ <!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ <title>英语启蒙</title>
+ <style>
+   * { margin: 0; padding: 0; box-sizing: border-box; }
+   body {
+     font-family: -apple-system,"PingFang SC",system-ui,sans-serif;
+     min-height: 100dvh;
+     background: linear-gradient(180deg,#fce7f3 0%,#fdf2f8 40%,#fef9c3 100%);
+     display: flex; align-items: center; justify-content: center; padding: 16px;
+   }
+   .card {
+     background: rgba(255,255,255,.92); backdrop-filter: blur(8px);
+     border-radius: 28px; padding: 28px 24px 24px; max-width: 400px;
+     width: 100%; box-shadow: 0 8px 40px rgba(0,0,0,.07);
+   }
+   .top-bar {
+     display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;
+   }
+   .btn-back { background: none; border: none; font-size: 22px; cursor: pointer; padding: 4px 6px; border-radius: 10px; }
+   .score-display { font-size: 15px; font-weight: 600; color: #d97706; background: #fef3c7; padding: 4px 14px; border-radius: 20px; }
+ 
+   .emoji-area {
+     display: flex; align-items: center; justify-content: center;
+     min-height: 140px; padding: 16px 0;
+   }
+   .emoji-display {
+     font-size: 80px; line-height: 1;
+     animation: pop-in .4s cubic-bezier(.34,1.56,.64,1) both;
+   }
+   @keyframes pop-in {
+     0% { transform: scale(0) rotate(-15deg); opacity: 0; }
+     100% { transform: scale(1) rotate(0deg); opacity: 1; }
+   }
+ 
+   .hint { text-align: center; font-size: 14px; color: #94a3b8; margin-bottom: 16px; }
+ 
+   .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+   .opt-btn {
+     width: 100%; padding: 16px 20px; border: 2px solid #e2e8f0; border-radius: 16px;
+     background: #fff; font-size: 19px; font-weight: 600; color: #1e293b;
+     cursor: pointer; transition: all .15s; text-align: center;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .opt-btn:active { transform: scale(.97); }
+   .opt-btn.correct { border-color: #4ade80; background: #f0fdf4; }
+   .opt-btn.wrong { border-color: #f87171; background: #fef2f2; animation: shake .4s ease; }
+   .opt-btn:disabled { cursor: default; opacity: 1; }
+   @keyframes shake {
+     0%,100% { transform: translateX(0); }
+     20% { transform: translateX(-8px); }
+     40% { transform: translateX(8px); }
+     60% { transform: translateX(-6px); }
+     80% { transform: translateX(6px); }
+   }
+ 
+   .feedback {
+     text-align: center; padding: 12px; border-radius: 14px;
+     font-size: 20px; font-weight: 700; display: none;
+   }
+   .feedback.show { display: block; }
+   .feedback.ok { background: #f0fdf4; color: #16a34a; animation: pop .4s cubic-bezier(.34,1.56,.64,1); }
+   .feedback.fail { background: #fef2f2; color: #dc2626; animation: pop .4s ease; }
+   @keyframes pop { 0% { transform: scale(.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+ 
+   .btn-next {
+     display: none; width: 100%; padding: 14px 0;
+     background: linear-gradient(135deg,#6366f1,#818cf8); color: #fff;
+     font-size: 16px; font-weight: 600; border: none; border-radius: 14px;
+     cursor: pointer; transition: transform .15s;
+   }
+   .btn-next:active { transform: scale(.96); }
+   .btn-next.show { display: block; animation: pop .35s cubic-bezier(.34,1.56,.64,1); }
+ </style>
+ </head>
+ <body>
+ 
+ <div class="card">
+   <div class="top-bar">
+     <button class="btn-back" onclick="history.back()">\u2190</button>
+     <span class="score-display" id="scoreDisplay">\u2B50 0</span>
+   </div>
+ 
+   <div class="emoji-area"><div class="emoji-display" id="emojiDisplay">\uD83D\uDC31</div></div>
+   <div class="hint">\u8BF7\u9009\u62E9\u6B63\u786E\u7684\u82F1\u6587\u5355\u8BCD</div>
+ 
+   <div class="options" id="optionsContainer"></div>
+   <div class="feedback" id="feedback"></div>
+   <button class="btn-next" id="nextBtn">\u2192 \u4E0B\u4E00\u4E2A</button>
+ </div>
+ 
+ <script>
+   (function () {
+     "use strict";
+ 
+     var WORDS = [
+       { emoji: "\uD83D\uDC31", word: "cat", hint: "\u732B" },
+       { emoji: "\uD83D\uDC36", word: "dog", hint: "\u72D7" },
+       { emoji: "\uD83D\uDC30", word: "rabbit", hint: "\u5154\u5B50" },
+       { emoji: "\uD83D\uDC3C", word: "panda", hint: "\u718A\u732B" },
+       { emoji: "\uD83D\uDC38", word: "frog", hint: "\u9752\u86D9" },
+       { emoji: "\uD83D\uDC3B", word: "bear", hint: "\u718A" },
+       { emoji: "\uD83E\uDD81", word: "lion", hint: "\u72EE\u5B50" },
+       { emoji: "\uD83D\uDC18", word: "elephant", hint: "\u5927\u8C61" },
+       { emoji: "\uD83D\uDC37", word: "pig", hint: "\u732A" },
+       { emoji: "\uD83D\uDC35", word: "monkey", hint: "\u7334\u5B50" },
+       { emoji: "\uD83D\uDC14", word: "chicken", hint: "\u9E21" },
+       { emoji: "\uD83D\uDC27", word: "penguin", hint: "\u4F01\u9E45" },
+       { emoji: "\uD83C\uDF4E", word: "apple", hint: "\u82F9\u679C" },
+       { emoji: "\uD83C\uDF4C", word: "banana", hint: "\u9999\u8549" },
+       { emoji: "\uD83C\uDF4A", word: "orange", hint: "\u6A59\u5B50" },
+       { emoji: "\uD83C\uDF47", word: "grape", hint: "\u8461\u8404" },
+       { emoji: "\uD83D\uDD34", word: "red", hint: "\u7EA2\u8272" },
+       { emoji: "\uD83D\uDD35", word: "blue", hint: "\u84DD\u8272" },
+       { emoji: "\uD83D\uDFE2", word: "green", hint: "\u7EFF\u8272" },
+       { emoji: "\uD83D\uDFE1", word: "yellow", hint: "\u9EC4\u8272" },
+       { emoji: "\uD83D\uDCA7", word: "water", hint: "\u6C34" },
+       { emoji: "\u2600\uFE0F", word: "sun", hint: "\u592A\u9633" },
+       { emoji: "\uD83C\uDF19", word: "moon", hint: "\u6708\u4EAE" },
+       { emoji: "\u2B50", word: "star", hint: "\u661F\u661F" },
+     ];
+ 
+     var LABELS = ["A","B","C"];
+     var score = 0, answered = false;
+ 
+     var emojiEl = document.getElementById("emojiDisplay");
+     var optsEl  = document.getElementById("optionsContainer");
+     var fbEl    = document.getElementById("feedback");
+     var nextBtn = document.getElementById("nextBtn");
+     var scoreEl = document.getElementById("scoreDisplay");
+ 
+     function rand(min,max) { return Math.floor(Math.random()*(max-min+1))+min; }
+     function shuffle(a) { for(var i=a.length-1;i>0;i--){var j=rand(0,i);var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+ 
+     function loadWord() {
+       answered = false;
+       fbEl.className = "feedback"; fbEl.style.display = "none";
+       nextBtn.className = "btn-next";
+ 
+       var word = WORDS[rand(0, WORDS.length - 1)];
+       emojiEl.textContent = word.emoji;
+       void emojiEl.offsetWidth;
+ 
+       var wrongs = WORDS.filter(function(w){return w.word!==word.word;});
+       shuffle(wrongs);
+       var opts = [word].concat(wrongs.slice(0,2));
+       shuffle(opts);
+ 
+       var html = "";
+       opts.forEach(function(w,i){
+         html += '<button class="opt-btn" data-val="'+w.word+'">'+LABELS[i]+'. '+w.word+'</button>';
+       });
+       optsEl.innerHTML = html;
+ 
+       [].forEach.call(optsEl.children, function(btn){
+         btn.addEventListener("click", function(){
+           if(answered) return;
+           handleAnswer(btn, btn.getAttribute("data-val"), word.word, word.hint);
+         });
+       });
+     }
+ 
+     function handleAnswer(btn, val, correct, hint) {
+       answered = true;
+       var btns = optsEl.children;
+       if (val === correct) {
+         score++;
+         scoreEl.textContent = "\u2B50 " + score;
+         btn.className = "opt-btn correct"; btn.disabled = true;
+         fbEl.textContent = "\uD83C\uDF89 \u592A\u68D2\u5566\uFF01\uFF01";
+         fbEl.className = "feedback ok show";
+         nextBtn.textContent = "\u2192 \u4E0B\u4E00\u4E2A";
+         nextBtn.className = "btn-next show";
+         [].forEach.call(btns, function(b){if(b!==btn)b.disabled=true;});
+       } else {
+         btn.className = "opt-btn wrong";
+         fbEl.textContent = "\uD83D\uDCA1 \u518D\u60F3\u60F3\uFF0C\u8FD9\u662F " + hint;
+         fbEl.className = "feedback fail show";
+         [].forEach.call(btns, function(b){b.disabled=true;});
+         [].forEach.call(btns, function(b){
+           if(b.getAttribute("data-val")===correct) b.className="opt-btn correct";
+         });
+         setTimeout(function(){
+           btn.className="opt-btn"; btn.disabled=false;
+           fbEl.className="feedback"; fbEl.style.display="none";
+           [].forEach.call(btns, function(b){
+             if(b.getAttribute("data-val")===correct) b.className="opt-btn";
+           });
+           answered=false;
+         },1500);
+       }
+     }
+ 
+     nextBtn.addEventListener("click", loadWord);
+     loadWord();
+   })();
+ </script>
+ </body>
+ </html>

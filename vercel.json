@@ -1,0 +1,15 @@
+ {
+   "version": 2,
+   "buildCommand": null,
+   "outputDirectory": ".",
+   "framework": null,
+   "routes": [
+     { "src": "/", "dest": "/index.html" },
+     { "src": "/child-select", "dest": "/child-select.html" },
+     { "src": "/modules/(.*)", "dest": "/modules/$1" },
+     { "src": "/outputs/(.*)", "dest": "/outputs/$1" },
+     { "src": "/(.*)", "dest": "/$1" }
+   ],
+   "cleanUrls": true,
+   "trailingSlash": false
+ }

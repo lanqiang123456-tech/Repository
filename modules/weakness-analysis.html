@@ -1,0 +1,277 @@
+ <!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ <title>知识点分析</title>
+ <style>
+   * { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+   body {
+     font-family: -apple-system, "PingFang SC", system-ui, sans-serif;
+     min-height: 100dvh;
+     background: linear-gradient(180deg, #fef9c3 0%, #e0f2fe 50%, #ede9fe 100%);
+     padding: 16px;
+     display: flex;
+     justify-content: center;
+   }
+ 
+   .page {
+     width: 100%;
+     max-width: 480px;
+     padding-top: 8px;
+     padding-bottom: 40px;
+   }
+ 
+   .top-bar {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin-bottom: 16px;
+   }
+   .top-left {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+   }
+   .btn-back {
+     background: none; border: none; font-size: 22px; cursor: pointer;
+     padding: 4px 6px; border-radius: 10px;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-back:active { background: #f1f5f9; }
+   .page-title {
+     font-size: 18px; font-weight: 700; color: #1e293b;
+   }
+   .btn-reset {
+     background: #fef2f2; border: 1px solid #fca5a5; color: #dc2626;
+     font-size: 13px; font-weight: 600; padding: 6px 14px; border-radius: 10px;
+     cursor: pointer; transition: all .15s;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-reset:active { transform: scale(.96); }
+   .btn-reset:disabled { opacity: .4; cursor: default; transform: none; }
+ 
+   /* ---- summary card ---- */
+   .summary-card {
+     background: rgba(255,255,255,.92);
+     backdrop-filter: blur(8px);
+     border-radius: 18px;
+     padding: 20px;
+     margin-bottom: 16px;
+     text-align: center;
+     border: 2px solid #fca5a5;
+   }
+   .summary-label {
+     font-size: 13px; color: #b91c1c; font-weight: 600; margin-bottom: 4px;
+   }
+   .summary-weak {
+     font-size: 28px; font-weight: 700; color: #991b1b; margin-bottom: 2px;
+   }
+   .summary-count {
+     font-size: 14px; color: #b91c1c; margin-bottom: 12px;
+   }
+   .summary-empty {
+     text-align: center; padding: 40px 20px; color: #64748b; font-size: 15px;
+   }
+   .summary-empty .icon { font-size: 48px; margin-bottom: 10px; }
+   .btn-practice {
+     display: inline-block;
+     padding: 10px 28px;
+     background: linear-gradient(135deg, #6366f1, #818cf8);
+     color: #fff; font-size: 15px; font-weight: 600; border: none;
+     border-radius: 12px; cursor: pointer; text-decoration: none;
+   }
+ 
+   /* ---- weakness list ---- */
+   .wk-list { }
+   .wk-item {
+     background: rgba(255,255,255,.92);
+     backdrop-filter: blur(8px);
+     border-radius: 14px;
+     padding: 14px 16px;
+     margin-bottom: 10px;
+     box-shadow: 0 2px 10px rgba(0,0,0,.04);
+     animation: slide-in .3s ease;
+   }
+   @keyframes slide-in {
+     0%   { transform: translateY(8px); opacity: 0; }
+     100% { transform: translateY(0);   opacity: 1; }
+   }
+   .wk-header {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin-bottom: 6px;
+   }
+   .wk-name {
+     display: flex;
+     align-items: center;
+     gap: 8px;
+     font-size: 16px; font-weight: 600; color: #1e293b;
+   }
+   .wk-badge {
+     font-size: 11px; font-weight: 700;
+     padding: 2px 8px; border-radius: 8px;
+   }
+   .wk-badge.weak {
+     background: #fecaca; color: #b91c1c;
+   }
+   .wk-badge.clean {
+     background: #bbf7d0; color: #15803d;
+   }
+   .wk-count {
+     font-size: 14px; font-weight: 700; color: #475569;
+   }
+   .wk-track {
+     height: 10px;
+     border-radius: 5px;
+     background: #f1f5f9;
+     overflow: hidden;
+     margin-bottom: 4px;
+   }
+   .wk-fill {
+     height: 100%;
+     border-radius: 5px;
+     transition: width .5s ease;
+   }
+   .wk-fill.default { background: linear-gradient(90deg, #6366f1, #818cf8); }
+   .wk-fill.weak    { background: linear-gradient(90deg, #ef4444, #f87171); }
+ 
+   .wk-emoji {
+     font-size: 20px;
+     width: 28px;
+     text-align: center;
+   }
+ </style>
+ </head>
+ <body>
+ 
+ <div class="page">
+   <div class="top-bar">
+     <div class="top-left">
+       <button class="btn-back" onclick="history.back()">\u2190</button>
+       <span class="page-title">\u77E5\u8BC6\u70B9\u5206\u6790</span>
+     </div>
+     <button class="btn-reset" id="resetBtn">\u91CD\u7F6E\u6570\u636E</button>
+   </div>
+ 
+   <div id="summaryArea"></div>
+   <div class="wk-list" id="listArea"></div>
+ </div>
+ 
+ <script>
+   (function () {
+     "use strict";
+ 
+     var ALL_WEAKNESS = [
+       { key: "\u52A0\u6CD5", emoji: "\uD83D\uDD22" },
+       { key: "\u51CF\u6CD5", emoji: "\uD83D\uDD2B" },
+       { key: "\u4E58\u6CD5", emoji: "\u2716\uFE0F" },
+       { key: "\u9664\u6CD5", emoji: "\u2797" },
+       { key: "\u5206\u6570", emoji: "\uD83D\uDCD0" },
+       { key: "\u65B9\u7A0B", emoji: "\uD83D\uDCDD" },
+     ];
+ 
+     var summaryEl = document.getElementById("summaryArea");
+     var listEl    = document.getElementById("listArea");
+     var resetBtn  = document.getElementById("resetBtn");
+ 
+     function getKey() {
+       var uid = parseInt(localStorage.getItem("currentUserId")) || 1;
+       return "weakness_" + uid;
+     }
+ 
+     function load() {
+       var rawData = {};
+       try {
+         var raw = localStorage.getItem(getKey());
+         if (raw) rawData = JSON.parse(raw);
+       } catch (e) { /* ignore */ }
+ 
+       /* build full data with 0 for missing */
+       var items = ALL_WEAKNESS.map(function (w) {
+         return {
+           key: w.key,
+           emoji: w.emoji,
+           count: rawData[w.key] || 0
+         };
+       });
+ 
+       /* find max and total */
+       var maxCount = 0;
+       var total = 0;
+       items.forEach(function (it) {
+         if (it.count > maxCount) maxCount = it.count;
+         total += it.count;
+       });
+ 
+       /* find weakest (highest count) */
+       var weakest = [];
+       items.forEach(function (it) {
+         if (weakest.length === 0 || it.count > weakest[0].count) {
+           weakest = [it];
+         } else if (it.count === weakest[0].count) {
+           weakest.push(it);
+         }
+       });
+ 
+       var hasData = total > 0;
+       resetBtn.disabled = !hasData;
+ 
+       /* summary */
+       if (hasData) {
+         var weakNames = weakest.map(function (w) { return w.key; }).join("\u3001");
+         var weakEmojis = weakest.map(function (w) { return w.emoji; }).join("");
+         summaryEl.innerHTML =
+           '<div class="summary-card">'
+           + '<div class="summary-label">\uD83C\uDFC6 \u6700\u5F31\u77E5\u8BC6\u70B9</div>'
+           + '<div class="summary-weak">' + weakEmojis + ' ' + weakNames + '</div>'
+           + '<div class="summary-count">\u7D2F\u8BA1 ' + weakest[0].count + ' \u6B21\u9519\u8BEF</div>'
+           + '<a class="btn-practice" href="math-game.html">\uD83C\uDFAF \u53BB\u505A\u9898\u7EC3\u4E60</a>'
+           + '</div>';
+       } else {
+         summaryEl.innerHTML =
+           '<div class="summary-empty"><div class="icon">\uD83C\uDF89</div>'
+           + '<p>\u6682\u65E0\u6570\u636E\uFF0C\u53BB\u7B54\u9898\u540E\u518D\u6765\u770B\u770B\uFF01</p>'
+           + '<a class="btn-practice" href="math-game.html" style="margin-top:14px;display:inline-block">\u2192 \u53BB\u505A\u9898</a>'
+           + '</div>';
+       }
+ 
+       /* item list sorted by count desc */
+       items.sort(function (a, b) { return b.count - a.count; });
+ 
+       var html = "";
+       items.forEach(function (it, idx) {
+         var barPct = maxCount > 0 ? (it.count / maxCount) * 100 : 0;
+         var isWeak = hasData && it.count > 0 && it.count === maxCount;
+         var isZero = it.count === 0;
+ 
+         var badge = "";
+         if (isWeak) badge = '<span class="wk-badge weak">\u6700\u5F31</span>';
+         else if (isZero) badge = '<span class="wk-badge clean">\u2714</span>';
+ 
+         var fillCls = isWeak ? "weak" : "default";
+         html += '<div class="wk-item" style="animation-delay:' + (idx * 0.06) + 's">'
+           + '<div class="wk-header">'
+           + '<div class="wk-name"><span class="wk-emoji">' + it.emoji + '</span>' + it.key + badge + '</div>'
+           + '<span class="wk-count">' + it.count + '</span>'
+           + '</div>'
+           + '<div class="wk-track"><div class="wk-fill ' + fillCls + '" style="width:' + barPct + '%"></div></div>'
+           + '</div>';
+       });
+       listEl.innerHTML = html;
+     }
+ 
+     resetBtn.addEventListener("click", function () {
+       if (confirm("\u786E\u5B9A\u91CD\u7F6E\u6240\u6709\u77E5\u8BC6\u70B9\u6570\u636E\u5417\uFF1F")) {
+         try { localStorage.removeItem(getKey()); } catch (e) { /* ignore */ }
+         load();
+       }
+     });
+ 
+     load();
+   })();
+ </script>
+ </body>
+ </html>

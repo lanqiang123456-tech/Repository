@@ -1,0 +1,414 @@
+ <!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ <title>数一数</title>
+ <style>
+   * { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+   body {
+     font-family: -apple-system, "PingFang SC", system-ui, sans-serif;
+     min-height: 100dvh;
+     background: linear-gradient(180deg, #fce7f3 0%, #fdf2f8 40%, #fef9c3 100%);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 16px;
+   }
+ 
+   .card {
+     background: rgba(255,255,255,.92);
+     backdrop-filter: blur(8px);
+     -webkit-backdrop-filter: blur(8px);
+     border-radius: 28px;
+     padding: 28px 24px 24px;
+     width: 100%;
+     max-width: 400px;
+     box-shadow: 0 8px 40px rgba(0,0,0,.07);
+     position: relative;
+     overflow: hidden;
+   }
+ 
+   /* ---- top bar ---- */
+   .top-bar {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin-bottom: 20px;
+   }
+   .btn-back {
+     background: none;
+     border: none;
+     font-size: 22px;
+     cursor: pointer;
+     padding: 4px 6px;
+     border-radius: 10px;
+     transition: background .15s;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-back:active { background: #f1f5f9; }
+   .score-display {
+     font-size: 15px;
+     font-weight: 600;
+     color: #6366f1;
+     background: #eef2ff;
+     padding: 4px 14px;
+     border-radius: 20px;
+   }
+ 
+   /* ---- animals area ---- */
+   .animals-area {
+     min-height: 120px;
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     gap: 8px;
+     padding: 16px 8px;
+     margin-bottom: 8px;
+   }
+   .animal-item {
+     font-size: 44px;
+     line-height: 1;
+     animation: pop-in .35s cubic-bezier(.34,1.56,.64,1) both;
+   }
+   @keyframes pop-in {
+     0%   { transform: scale(0) rotate(-20deg); opacity: 0; }
+     100% { transform: scale(1) rotate(0deg);   opacity: 1; }
+   }
+   .animal-item:nth-child(1)  { animation-delay: .00s; }
+   .animal-item:nth-child(2)  { animation-delay: .04s; }
+   .animal-item:nth-child(3)  { animation-delay: .08s; }
+   .animal-item:nth-child(4)  { animation-delay: .12s; }
+   .animal-item:nth-child(5)  { animation-delay: .16s; }
+   .animal-item:nth-child(6)  { animation-delay: .20s; }
+   .animal-item:nth-child(7)  { animation-delay: .24s; }
+   .animal-item:nth-child(8)  { animation-delay: .28s; }
+   .animal-item:nth-child(9)  { animation-delay: .32s; }
+   .animal-item:nth-child(10) { animation-delay: .36s; }
+ 
+   /* ---- question ---- */
+   .question {
+     text-align: center;
+     font-size: 20px;
+     font-weight: 700;
+     color: #1e293b;
+     margin-bottom: 20px;
+     line-height: 1.5;
+   }
+   .question .animal-name {
+     color: #6366f1;
+   }
+ 
+   /* ---- options ---- */
+   .options {
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+     margin-bottom: 16px;
+   }
+   .opt-btn {
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     width: 100%;
+     padding: 16px 20px;
+     border: 2px solid #e2e8f0;
+     border-radius: 16px;
+     background: #fff;
+     font-size: 18px;
+     font-weight: 600;
+     color: #1e293b;
+     cursor: pointer;
+     transition: all .15s;
+     -webkit-tap-highlight-color: transparent;
+     text-align: left;
+   }
+   .opt-btn:active { transform: scale(.98); }
+   .opt-btn .opt-label {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     width: 32px;
+     height: 32px;
+     border-radius: 50%;
+     background: #f1f5f9;
+     color: #475569;
+     font-size: 14px;
+     font-weight: 700;
+     flex-shrink: 0;
+   }
+   .opt-btn.correct {
+     border-color: #4ade80;
+     background: #f0fdf4;
+   }
+   .opt-btn.correct .opt-label { background: #4ade80; color: #fff; }
+   .opt-btn.wrong {
+     border-color: #f87171;
+     background: #fef2f2;
+     animation: shake .4s ease;
+   }
+   .opt-btn.wrong .opt-label { background: #f87171; color: #fff; }
+   .opt-btn:disabled { cursor: default; opacity: 1; }
+ 
+   @keyframes shake {
+     0%, 100% { transform: translateX(0); }
+     20%      { transform: translateX(-8px); }
+     40%      { transform: translateX(8px); }
+     60%      { transform: translateX(-6px); }
+     80%      { transform: translateX(6px); }
+   }
+ 
+   /* ---- feedback ---- */
+   .feedback {
+     text-align: center;
+     padding: 12px;
+     border-radius: 14px;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 12px;
+     display: none;
+   }
+   .feedback.show { display: block; }
+   .feedback.correct {
+     background: #f0fdf4;
+     color: #16a34a;
+     animation: feedback-pop .4s cubic-bezier(.34,1.56,.64,1);
+   }
+   .feedback.wrong {
+     background: #fef2f2;
+     color: #dc2626;
+     animation: feedback-pop .4s cubic-bezier(.34,1.56,.64,1);
+   }
+   @keyframes feedback-pop {
+     0%   { transform: scale(.5); opacity: 0; }
+     100% { transform: scale(1);  opacity: 1; }
+   }
+ 
+   /* ---- next btn ---- */
+   .btn-next {
+     display: none;
+     width: 100%;
+     padding: 16px 0;
+     background: linear-gradient(135deg, #6366f1, #818cf8);
+     color: #fff;
+     font-size: 17px;
+     font-weight: 600;
+     border: none;
+     border-radius: 14px;
+     cursor: pointer;
+     transition: transform .2s;
+     -webkit-tap-highlight-color: transparent;
+   }
+   .btn-next:active { transform: scale(.96); }
+   .btn-next.show { display: block; animation: feedback-pop .35s cubic-bezier(.34,1.56,.64,1); }
+ 
+   /* ---- celebration confetti ---- */
+   .confetti-container {
+     position: fixed;
+     top: 0; left: 0; right: 0; bottom: 0;
+     pointer-events: none;
+     z-index: 999;
+     overflow: hidden;
+   }
+   .confetti {
+     position: absolute;
+     width: 10px;
+     height: 10px;
+     border-radius: 2px;
+     animation: confetti-fall linear forwards;
+   }
+   @keyframes confetti-fall {
+     0%   { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+     100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+   }
+ </style>
+ </head>
+ <body>
+ 
+ <div class="card" id="app">
+   <div class="top-bar">
+     <button class="btn-back" id="backBtn" onclick="history.back()">\u2190</button>
+     <span class="score-display" id="scoreDisplay">\u2B50 0</span>
+   </div>
+ 
+   <div class="animals-area" id="animalsArea"></div>
+ 
+   <div class="question" id="questionText">\u52A0\u8F7D\u4E2D\u2026</div>
+ 
+   <div class="options" id="optionsContainer"></div>
+ 
+   <div class="feedback" id="feedback"></div>
+ 
+   <button class="btn-next" id="nextBtn">\u2192 \u4E0B\u4E00\u9898</button>
+ </div>
+ 
+ <div class="confetti-container" id="confettiContainer"></div>
+ 
+ <script>
+   (function () {
+     "use strict";
+ 
+     var ANIMALS = [
+       { emoji: "\uD83D\uDC30", name: "\u5154\u5B50" },
+       { emoji: "\uD83D\uDC31", name: "\u732B" },
+       { emoji: "\uD83D\uDC36", name: "\u72D7" },
+       { emoji: "\uD83D\uDC3C", name: "\u718A\u732B" },
+       { emoji: "\uD83D\uDC38", name: "\u9752\u86D9" },
+       { emoji: "\uD83D\uDC3B", name: "\u5C0F\u718A" },
+       { emoji: "\uD83E\uDD8A", name: "\u72D0\u72F8" },
+       { emoji: "\uD83D\uDC37", name: "\u5C0F\u732A" },
+       { emoji: "\uD83D\uDC35", name: "\u7334\u5B50" },
+       { emoji: "\uD83E\uDD81", name: "\u72EE\u5B50" },
+       { emoji: "\uD83D\uDC14", name: "\u5C0F\u9E21" },
+       { emoji: "\uD83D\uDC27", name: "\u4F01\u9E45" },
+       { emoji: "\uD83D\uDC2D", name: "\u8001\u9F20" },
+       { emoji: "\uD83D\uDC18", name: "\u5927\u8C61" },
+     ];
+ 
+     var LABELS = ["A", "B", "C"];
+     var score = 0;
+     var answered = false;
+ 
+     var animalsEl   = document.getElementById("animalsArea");
+     var questionEl  = document.getElementById("questionText");
+     var optionsEl   = document.getElementById("optionsContainer");
+     var feedbackEl  = document.getElementById("feedback");
+     var nextBtn     = document.getElementById("nextBtn");
+     var scoreDisp   = document.getElementById("scoreDisplay");
+     var confettiEl  = document.getElementById("confettiContainer");
+ 
+     function rand(min, max) {
+       return Math.floor(Math.random() * (max - min + 1)) + min;
+     }
+ 
+     function shuffle(arr) {
+       for (var i = arr.length - 1; i > 0; i--) {
+         var j = rand(0, i);
+         var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+       }
+       return arr;
+     }
+ 
+     function loadQuestion() {
+       answered = false;
+       feedbackEl.className = "feedback";
+       feedbackEl.style.display = "none";
+       nextBtn.className = "btn-next";
+       confettiEl.innerHTML = "";
+ 
+       /* pick animal */
+       var animal = ANIMALS[rand(0, ANIMALS.length - 1)];
+       var count  = rand(1, 10);
+ 
+       /* render animals */
+       var html = "";
+       for (var i = 0; i < count; i++) {
+         html += '<span class="animal-item" style="animation-delay:' + (i * 0.045).toFixed(3) + 's">' + animal.emoji + '</span>';
+       }
+       animalsEl.innerHTML = html;
+       /* force reflow so animation restarts */
+       void animalsEl.offsetWidth;
+ 
+       questionEl.innerHTML = '\u6709\u51E0\u53EA <span class="animal-name">' + animal.name + '</span>\uFF1F';
+ 
+       /* generate options */
+       var wrongs = [];
+       while (wrongs.length < 2) {
+         var w = rand(1, 10);
+         if (w !== count && wrongs.indexOf(w) === -1) wrongs.push(w);
+       }
+       var opts = [count].concat(wrongs);
+       shuffle(opts);
+ 
+       var optHtml = "";
+       opts.forEach(function (val, idx) {
+         optHtml += '<button class="opt-btn" data-val="' + val + '">'
+           + '<span class="opt-label">' + LABELS[idx] + '</span>'
+           + '<span>' + val + '\u53EA</span>'
+           + '</button>';
+       });
+       optionsEl.innerHTML = optHtml;
+ 
+       /* bind option clicks */
+       [].forEach.call(optionsEl.children, function (btn) {
+         btn.addEventListener("click", function (e) {
+           if (answered) return;
+           handleAnswer(btn, parseInt(btn.getAttribute("data-val")), count);
+         });
+       });
+     }
+ 
+     function handleAnswer(btn, val, correct) {
+       answered = true;
+       var btns = optionsEl.children;
+ 
+       if (val === correct) {
+         /* correct */
+         score++;
+         scoreDisp.textContent = "\u2B50 " + score;
+         btn.className = "opt-btn correct";
+         btn.disabled = true;
+         feedbackEl.textContent = "\uD83C\uDF89 \u592A\u68D2\u5566\uFF01";
+         feedbackEl.className = "feedback correct show";
+         launchConfetti();
+         nextBtn.textContent = "\u2192 \u4E0B\u4E00\u9898";
+         nextBtn.className = "btn-next show";
+         /* disable other btns */
+         [].forEach.call(btns, function (b) { if (b !== btn) b.disabled = true; });
+       } else {
+         /* wrong */
+         btn.className = "opt-btn wrong";
+         feedbackEl.textContent = "\uD83D\uDCA1 \u518D\u8BD5\u8BD5\u770B\u3002";
+         feedbackEl.className = "feedback wrong show";
+         /* highlight correct answer */
+         [].forEach.call(btns, function (b) {
+           if (parseInt(b.getAttribute("data-val")) === correct) {
+             b.className = "opt-btn correct";
+           }
+         });
+         /* disable then re-enable after 1s */
+         [].forEach.call(btns, function (b) { b.disabled = true; });
+         var self = this;
+         setTimeout(function () {
+           btn.className = "opt-btn";
+           btn.disabled = false;
+           feedbackEl.className = "feedback";
+           feedbackEl.style.display = "none";
+           [].forEach.call(btns, function (b) {
+             if (parseInt(b.getAttribute("data-val")) === correct) {
+               b.className = "opt-btn";
+             }
+           });
+           answered = false;
+         }, 1000);
+       }
+     }
+ 
+     function launchConfetti() {
+       var colors = ["#ef4444","#f59e0b","#10b981","#3b82f6","#8b5cf6","#ec4899","#f97316"];
+       for (var i = 0; i < 40; i++) {
+         var el = document.createElement("div");
+         el.className = "confetti";
+         el.style.left = rand(5, 90) + "%";
+         el.style.background = colors[rand(0, colors.length - 1)];
+         el.style.width  = rand(6, 12) + "px";
+         el.style.height = rand(6, 12) + "px";
+         el.style.borderRadius = rand(0, 1) ? "50%" : "2px";
+         el.style.animationDuration = (rand(15, 30) / 10) + "s";
+         el.style.animationDelay = (rand(0, 5) / 10) + "s";
+         confettiEl.appendChild(el);
+       }
+       setTimeout(function () { confettiEl.innerHTML = ""; }, 4000);
+     }
+ 
+     /* next */
+     nextBtn.addEventListener("click", loadQuestion);
+ 
+     /* start */
+     loadQuestion();
+   })();
+ </script>
+ </body>
+ </html>
